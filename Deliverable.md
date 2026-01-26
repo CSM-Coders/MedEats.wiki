@@ -1,7 +1,7 @@
 # Deliverable 1: Project Definition and Software Requirements Specification
 Project Name: MedEats
 
-1. Introduction
+Introduction
 
 1.1 Product Perspective
 
