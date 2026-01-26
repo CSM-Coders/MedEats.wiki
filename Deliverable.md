@@ -2,6 +2,7 @@
 Project Name: MedEats
 
 1. Introduction
+
 1.1 Product Perspective
 
 FoodieMed is a standalone mobile application designed to help users in Medellín discover restaurants and share gastronomic experiences through a social platform integrated with a city map. The system combines geolocation services, social networking features, and AI-based search to provide a unified platform for restaurant discovery and recommendations.
