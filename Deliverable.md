@@ -160,8 +160,13 @@ LDR05: Store reviews and ratings linked to restaurants and users.
 3.4 Constraints (C)
 
 C01: The mobile application shall be developed using Flutter.
+
 C02: The backend shall be implemented using Django REST Framework.
+
 C03: MongoDB shall be used as the primary database.
+
 C04: Google Maps SDK shall be used for map visualization and geolocation.
+
 C05: Cloud storage (Firebase Storage or AWS S3) shall be used for multimedia content.
+
 C06: AI-based search shall be implemented using Python NLP techniques or external AI services.
