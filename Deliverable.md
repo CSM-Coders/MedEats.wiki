@@ -11,67 +11,67 @@ The system includes:
 
 a) System Interfaces
 
-Interactive map interface using Google Maps SDK.
+- Interactive map interface using Google Maps SDK.
 
-Social feed interface similar to Instagram.
+- Social feed interface similar to Instagram.
 
-REST API interface between mobile app and backend services.
+- REST API interface between mobile app and backend services.
 
 b) User Interfaces
 
-Mobile application developed using Flutter for Android and iOS.
+- Mobile application developed using Flutter for Android and iOS.
 
-Responsive and touch-optimized UI for smartphones.
+- Responsive and touch-optimized UI for smartphones.
 
 c) Hardware Interfaces
 
-Smartphones and tablets with GPS, camera, and internet connectivity.
+- Smartphones and tablets with GPS, camera, and internet connectivity.
 
 d) Software Interfaces
 
-Backend developed using Django REST Framework.
+- Backend developed using Django REST Framework.
 
-Database system using MongoDB for users, restaurants, posts, and reviews.
+- Database system using MongoDB for users, restaurants, posts, and reviews.
 
-AI module implemented in Python using NLP libraries for semantic search.
+- AI module implemented in Python using NLP libraries for semantic search.
 
 e) Communication Interfaces
 
-RESTful HTTP/HTTPS communication between client and server.
+- RESTful HTTP/HTTPS communication between client and server.
 
 f) Memory
 
-Cloud database storage (MongoDB Atlas).
+- Cloud database storage (MongoDB Atlas).
 
-Cloud media storage using Firebase Storage or AWS S3.
+- Cloud media storage using Firebase Storage or AWS S3.
 
 g) Operations
 
-24/7 online operation with real-time updates of restaurant data and social content.
+- 24/7 online operation with real-time updates of restaurant data and social content.
 
 h) Site Adaptation
 
-Initially designed for Medellín with scalable architecture for expansion to other cities.
+- Initially designed for Medellín with scalable architecture for expansion to other cities.
 
 1.2 Product Functions
 
-The platform will allow users to:
+- The platform will allow users to:
 
-View restaurants on an interactive map of Medellín.
+- View restaurants on an interactive map of Medellín.
 
-Search restaurants by name or food category using AI-based semantic search.
+- Search restaurants by name or food category using AI-based semantic search.
 
-View restaurant details including images, ratings, reviews, and menu.
+- View restaurant details including images, ratings, reviews, and menu.
 
-Register and log in using email authentication.
+- Register and log in using email authentication.
 
-Create posts with photos, videos, ratings, and comments.
+- Create posts with photos, videos, ratings, and comments.
 
-Follow other users and interact with posts through likes and comments.
+- Follow other users and interact with posts through likes and comments.
 
-View a personalized feed of gastronomic content.
+- View a personalized feed of gastronomic content.
 
-Maintain a personal profile with visited restaurants and ratings.
+- Maintain a personal profile with visited restaurants and ratings.
 
 1.3 User Characteristics
 
@@ -90,21 +90,21 @@ h) Physical/mental considerations: Optimized for mobile use with no advanced acc
 
 2. References
 
-References include:
+- References include:
 
-Google Maps SDK Documentation
+- Google Maps SDK Documentation
 
-Flutter Documentation
+- Flutter Documentation
 
-Django REST Framework Documentation
+- Django REST Framework Documentation
 
-MongoDB Documentation
+- MongoDB Documentation
 
-Firebase Storage Documentation
+- Firebase Storage Documentation
 
-ISO/IEC/IEEE 29148:2011 Standard
+- ISO/IEC/IEEE 29148:2011 Standard
 
-Academic example projects: NAX, TalentSwap, FridgeToFeast
+- Academic example projects: NAX, TalentSwap, FridgeToFeast
 
 3. Specific Requirements
 3.1 Functional Requirements (FR)
@@ -152,9 +152,13 @@ UR05: The UI shall use contrasting colors, base font size ≥ 16 px, and visible
 3.3 Logical Database Requirements (LDR)
 
 LDR01: Store user data (email, password, profile info).
+
 LDR02: Store restaurant data (name, category, location, images, menu).
+
 LDR03: Store posts (images, videos, captions, ratings).
+
 LDR04: Store user relationships (followers/following).
+
 LDR05: Store reviews and ratings linked to restaurants and users.
 
 3.4 Constraints (C)
