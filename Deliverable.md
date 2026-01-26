@@ -1,5 +1,6 @@
 # Deliverable 1: Project Definition and Software Requirements Specification
 Project Name: MedEats
+
 1. Introduction
 1.1 Product Perspective
 
@@ -137,7 +138,15 @@ FR14: The system shall store user-generated reviews associated with restaurants.
 
 3.2 Usability Requirements (UR)
 
-(same que antes, los dejé intactos)
+UR01: The system shall fit the Map and Feed pages on 360–414 px-wide screens without horizontal scrolling, and all tappable controls shall be ≥ 44×44 px.
+
+UR02: Users shall complete registration and login in ≤ 3 taps after entering each flow (excluding typing).
+
+UR03: On a 10 Mbps connection, Map and Feed pages shall load in ≤ 3.0 s at the 80th percentile.
+
+UR04: After submitting a post or review, the system shall show a success or error message within 1 s of the server response.
+
+UR05: The UI shall use contrasting colors, base font size ≥ 16 px, and visible focus indicators for accessibility.
 
 3.3 Logical Database Requirements (LDR)
 
