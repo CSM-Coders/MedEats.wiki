@@ -54,9 +54,6 @@ MedEats is intended for:
 Users are expected to have basic experience using smartphones and social media applications.
 
 ![Diagrama de contexto](images/Diagrama de contexto.png)
-
-
-
 ---
 
 ### Software and Hardware Context
