@@ -3,9 +3,9 @@ Project Name: MedEats
 
 Product Definition
 
-Section 1. Project Generalities
+### Section 1. Project Generalities
 
-### 1.1 Problem Description and Software Solution
+Problem Description and Software Solution
 
 Problem Description
 
