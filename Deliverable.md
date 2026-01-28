@@ -162,7 +162,7 @@ Artifacts generated:
 
 ---
 
-# 2.2 Requirement Prioritization – MoSCoW Method
+## Requirement Prioritization – MoSCoW Method
 
 To prioritize the functional requirements, the **MoSCoW method** was applied:
 
