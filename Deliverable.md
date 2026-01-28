@@ -5,7 +5,7 @@ Project Name: MedEats
 
 ## Section 1. Project Generalities
 
-## 1. Problem Description and Software Solution
+## 1.1 Problem Description and Software Solution
 
 ### Problem Description
 
@@ -31,7 +31,7 @@ This solution centralizes restaurant discovery and social recommendations in a s
 
 ---
 
-## 2. Project People and Roles
+## 1.2 Project People and Roles
 
 | Name | Institutional Email | Photo | Role |
 |------|--------------------|-------|------|
@@ -41,7 +41,7 @@ This solution centralizes restaurant discovery and social recommendations in a s
 
 ---
 
-## 3. Target Audience and Context
+## 1.3 Target Audience and Context
 
 ### Target Audience
 
@@ -72,7 +72,7 @@ Users are expected to have basic experience using smartphones and social media a
 
 ---
 
-## 4. Interaction Process Description
+## 1.4 Interaction Process Description
 
 ### User Types
 - Regular User (Foodie User)  
@@ -99,7 +99,7 @@ Users are expected to have basic experience using smartphones and social media a
 
 ---
 
-## 5. Glossary of Terms
+## 1.5 Glossary of Terms
 
 | Term | Definition |
 |------|------------|
@@ -116,7 +116,7 @@ Users are expected to have basic experience using smartphones and social media a
 
 # Section 2. Requirements Elicitation
 
-## 6. Requirements Elicitation Process
+## 2.1 Requirements Elicitation Process
 
 To identify the main functional requirements of MedEats, several requirements elicitation techniques were applied. The objective was to understand the needs of potential users and stakeholders and define the system scope for the academic semester.
 
@@ -162,7 +162,7 @@ Artifacts generated:
 
 ---
 
-# 7. Requirement Prioritization – MoSCoW Method
+# 2.2 Requirement Prioritization – MoSCoW Method
 
 To prioritize the functional requirements, the **MoSCoW method** was applied:
 
@@ -212,7 +212,7 @@ To prioritize the functional requirements, the **MoSCoW method** was applied:
 
 ---
 
-# 8. Competition Analysis
+# 2.3 Competition Analysis
 
 ## 1. Google Maps
 - **Company:** Google  
@@ -235,4 +235,173 @@ To prioritize the functional requirements, the **MoSCoW method** was applied:
 - **Cost:** Free for users  
 - **Description:** Platform for restaurant reviews and ratings.  
 - **Differentiation:** MedEats includes a social feed, followers, multimedia content, and AI-based search focused on Medellín.
+
+# section 3. User Story Mapping and Backlog
+
+# Section 4. Architecture Design
+
+# 4.1 Scope (MVP Scope Definition)
+
+The MVP will include:
+
+- Interactive map displaying restaurants in Medellín
+- Restaurant search by name and category
+- Restaurant detail view (images, ratings, menu, location)
+- User registration and authentication
+- Social feed with posts (images, ratings, comments)
+- User profiles with visited restaurants and ratings
+- Follow and like system between users
+- Admin panel for restaurant management
+
+The following features are considered **out of scope for the MVP** and may be implemented in future versions:
+
+- Advanced AI recommendation engine
+- Real-time chat between users
+- Business analytics for restaurants
+- Multicity expansion
+
+---
+
+# 4.2 System Dimensions and Non-Functional Requirements
+
+## System Dimensions
+
+The system is designed for an academic MVP with the following estimated dimensions:
+
+- Expected users: 500–2,000 users (students and early adopters)
+- Concurrent users: 50–200 simultaneous users
+- Expected requests per second: 10–50 API requests per second
+- Data storage: User profiles, posts, reviews, restaurant data, and images
+- Response time: ≤ 2 seconds for main operations
+- Availability: 99% uptime during academic testing
+
+---
+
+## Non-Functional Requirements Table
+
+| ID   | Category        | Requirement                                                                 | Priority |
+|------|----------------|------------------------------------------------------------------------------|----------|
+| NFR01 | Performance | The system shall respond to user requests within 2 seconds under normal load. | M |
+| NFR02 | Performance | Map and restaurant data shall load within 3 seconds on a standard mobile connection. | S |
+| NFR03 | Security | The system shall use secure password hashing and token-based authentication (JWT). | M |
+| NFR04 | Security | Administrative operations shall be restricted to authorized users only. | M |
+| NFR05 | Usability | Users shall complete main tasks (search, post, follow) in less than 3 interactions. | S |
+| NFR06 | Usability | The user interface shall be optimized for mobile screens and intuitive to use. | S |
+| NFR07 | Accessibility | The application shall use readable fonts and adequate color contrast. | S |
+| NFR08 | Accessibility | The system shall follow basic mobile accessibility guidelines. | C |
+| NFR09 | Scalability | The backend shall be designed to support horizontal scaling in cloud environments. | C |
+| NFR10 | Scalability | The system architecture shall allow future migration to microservices if required. | C |
+
+---
+
+# 4.3 Domain Modeling
+
+The main entities in the MedEats domain are:
+
+## User
+Represents a person registered in the system who can search restaurants, create posts, follow other users, and leave reviews.
+
+## Restaurant
+Represents a food establishment in Medellín with location, category, menu, images, and ratings.
+
+## Post
+Represents a social publication created by a user, containing images, videos, ratings, and comments related to a restaurant.
+
+## Review
+Represents a user evaluation and rating of a restaurant.
+
+## Follow
+Represents the relationship between users (follower and followed).
+
+## Admin
+Represents a system administrator responsible for managing restaurant data and moderating content.
+
+---
+
+### Domain Diagram
+**[To be added: Class Diagram or Entity-Relationship Diagram]**
+
+---
+
+# 4.4 Component Description
+
+The architecture of MedEats is divided into the following components:
+
+---
+
+## Mobile Application (Frontend)
+**Description:** User interface for interacting with the system.  
+**Technology:** Flutter (Dart)  
+**Responsibilities:**
+- Display map and restaurant markers
+- User authentication UI
+- Social feed and profile screens
+- Post creation and interaction
+
+---
+
+## Backend API Server
+**Description:** Core logic and data processing layer.  
+**Technology:** Node.js with Express or Django REST Framework  
+**Responsibilities:**
+- Handle user authentication
+- Manage restaurant data
+- Manage posts, reviews, and followers
+- Provide AI-based search endpoints
+
+---
+
+## Database System
+**Description:** Stores system data.  
+**Technology:** MongoDB  
+**Responsibilities:**
+- Store user data
+- Store restaurant information
+- Store posts, reviews, and social relationships
+
+---
+
+## Map and Geolocation Services
+**Description:** External service for maps and location.  
+**Technology:** Google Maps API  
+**Responsibilities:**
+- Provide map visualization
+- Geolocation and restaurant markers
+
+---
+
+## AI Search Module
+**Description:** Module for semantic search and recommendations.  
+**Technology:** Python-based NLP services or third-party AI APIs  
+**Responsibilities:**
+- Process natural language search queries
+- Recommend restaurants based on user preferences
+
+---
+
+## Admin Panel
+**Description:** Web-based panel for administrators.  
+**Technology:** React or Django Admin  
+**Responsibilities:**
+- Manage restaurant database
+- Moderate user content
+
+---
+
+# 4.5 System Component Diagram
+
+**[To be added: System Component Diagram]**
+
+---
+
+## Architecture Design Justification
+
+This architecture was selected because:
+
+- Mobile applications require a centralized backend for data management.
+- REST APIs allow scalability and easy integration with future services.
+- MongoDB provides flexibility for storing unstructured social content.
+- External APIs (Google Maps) reduce development complexity and increase reliability.
+- Modular components allow future expansion into microservices if needed.
+
 
