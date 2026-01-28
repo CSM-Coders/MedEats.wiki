@@ -1,8 +1,9 @@
 # Deliverable 1 – Sprint 0  
 Project Name: MedEats
 
-Product Definition
-# Section 1. Project Generalities
+#Product Definition
+
+##Section 1. Project Generalities
 
 ## 1. Problem Description and Software Solution
 
