@@ -236,7 +236,7 @@ Artifacts generated:
 - **Description:** Platform for restaurant reviews and ratings.  
 - **Differentiation:** MedEats includes a social feed, followers, multimedia content, and AI-based search focused on Medellín.
 
-# section 3. User Story Mapping and Backlog
+# Section 3. User Story Mapping and Backlog
 
 # Section 4. Architecture Design
 
