@@ -111,3 +111,32 @@ Interaction Process – Administrator
 | AI-based Search | Search functionality using artificial intelligence to understand natural language queries. |
 | Review | A user’s opinion and rating of a restaurant. |
 | Profile | A personal page showing user information and posts. |
+
+### Functional Requirements (MedEats)
+
+| ID   | Requirement                                                                 | Priority |
+|------|------------------------------------------------------------------------------|----------|
+| FR01 | The system shall display a welcome screen when the user opens the application. | S |
+| FR02 | The system shall allow users to register using email and password authentication. | M |
+| FR03 | The system shall allow registered users to log in using their credentials. | M |
+| FR04 | The system shall allow authenticated users to log out from the application. | S |
+| FR05 | The system should display the map of Medellín with restaurant markers on the home screen. | S |
+| FR06 | The system shall allow users to search restaurants by name using the search bar. | M |
+| FR07 | The system shall allow users to search restaurants by food category using AI-based semantic search. | C |
+| FR08 | The system shall display restaurant details when a marker is selected, including name, images, rating, location, and menu. | M |
+| FR09 | The system shall display restaurant locations using an external map service (e.g., Google Maps API). | M |
+| FR10 | The system shall allow users to filter restaurants by category, rating, or distance. | S |
+| FR11 | The system shall provide a social feed displaying posts from followed users. | M |
+| FR12 | The system shall allow users to create posts with images, videos, ratings, and comments. | M |
+| FR13 | The system shall allow users to like and comment on posts. | M |
+| FR14 | The system shall allow users to follow and unfollow other users. | M |
+| FR15 | The system shall provide a user profile page displaying posts, visited restaurants, and ratings. | M |
+| FR16 | The system shall allow users to view reviews and ratings of restaurants. | S |
+| FR17 | The system shall store user-generated reviews associated with restaurants. | S |
+| FR18 | The system shall allow users to mark restaurants as favorites. | S |
+| FR19 | The system shall allow an administrator to create, update, and manage restaurant data. | S |
+| FR20 | The system shall allow an administrator to delete restaurant data. | S |
+| FR21 | The system shall allow an administrator to moderate user-generated content such as reviews and posts. | S |
+| FR22 | The system could provide an admin dashboard with analytics about user activity and restaurant interactions. | C |
+| FR23 | The system could provide AI-based restaurant recommendations based on user preferences and interaction history. | C |
+| FR24 | The system shall allow users to contact restaurants or the platform via WhatsApp deep links. | S |
