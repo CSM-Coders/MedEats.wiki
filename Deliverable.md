@@ -138,6 +138,25 @@ User stories were created collaboratively to describe user-system interactions, 
 
 ---
 
+## Requirement Prioritization – MoSCoW Method
+
+To prioritize the functional requirements, the **MoSCoW method** was applied:
+
+- **Must (M):** Critical requirements  
+- **Should (S):** Important but not critical  
+- **Could (C):** Optional if time allows  
+- **Won’t (W):** Not implemented this semester  
+
+---
+
+### Prioritization Criteria
+- Academic scope and time constraints  
+- Technical feasibility  
+- User value and system impact  
+- Implementation complexity  
+
+---
+
 ### Participants
 
 | Name | Role | Email |
@@ -159,25 +178,6 @@ Artifacts generated:
 - Meeting notes and brainstorming diagrams  
 - Interview summaries  
 - Competitive analysis document  
-
----
-
-## Requirement Prioritization – MoSCoW Method
-
-To prioritize the functional requirements, the **MoSCoW method** was applied:
-
-- **Must (M):** Critical requirements  
-- **Should (S):** Important but not critical  
-- **Could (C):** Optional if time allows  
-- **Won’t (W):** Not implemented this semester  
-
----
-
-### Prioritization Criteria
-- Academic scope and time constraints  
-- Technical feasibility  
-- User value and system impact  
-- Implementation complexity  
 
 ---
 
