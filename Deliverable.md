@@ -1,21 +1,21 @@
 # Deliverable 1 Sprint 0
-## Project Name: MedEats
+Project Name: MedEats
 
-## Product Definition
+Product Definition
 
-### Section 1. Project Generalities
+Section 1. Project Generalities
 
 ### 1.1 Problem Description and Software Solution
 
-#### Problem Description
+Problem Description
 
 In Medellín, there is a large number of restaurants and food places distributed across the city. Users currently use multiple platforms such as Google Maps, Instagram, TikTok, and personal recommendations to find restaurants. However, this information is fragmented, not centralized, and not focused on social gastronomic experiences.
 
 Google Maps provides location and basic reviews, but it is not designed as a social network. Instagram allows sharing photos and videos, but it does not provide geolocation-based restaurant search or structured restaurant information. As a result, users have difficulty discovering restaurants, comparing options, and making informed decisions.
 
-#### Software Solution
+Software Solution
 
-To solve this problem, the project proposes FoodieMed, a mobile application that combines an interactive map of Medellín with a social network for food lovers. The application allows users to:
+To solve this problem, the project proposes MedEats, a mobile application that combines an interactive map of Medellín with a social network for food lovers. The application allows users to:
 
 - View restaurants on a map
 
