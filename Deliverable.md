@@ -29,11 +29,11 @@ To solve this problem, the project proposes MedEats, a mobile application that c
 
 - This solution centralizes restaurant discovery and social recommendations in a single platform.
 
-## Project People and Roles
+### Project People and Roles
 
 | Name | Institutional Email | Photo | Role |
 |------|--------------------|-------|------|
-| Camilo Álvarez | camilo.alvarez@eafit.edu.co | (Add photo) | Backend Developer / Requirements Analyst |
-| Team Member 2 | email@eafit.edu.co | (Add photo) | Frontend Developer |
-| Team Member 3 | email@eafit.edu.co | (Add photo) | UI/UX Designer |
-| Team Member 4 | email@eafit.edu.co | (Add photo) | Project Manager / Documentation |
+| Camilo Álvarez | calvarezv1@eafit.edu.co | (Add photo) | Backend Developer / Requirements Analyst |
+| Matías Monsalve | mmonsalvr1@eafit.edu.co | (Add photo) | Frontend Developer |
+| Samuel Calderon | sscalderod@eafit.edu.co | (Add photo) | UI/UX Designer |
+
