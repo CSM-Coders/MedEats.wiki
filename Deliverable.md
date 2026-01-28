@@ -216,8 +216,6 @@ To prioritize the functional requirements, the **MoSCoW method** was applied:
 
 # 8. Competition Analysis
 
----
-
 ## 1. Google Maps
 - **Company:** Google  
 - **Cost:** Free for users (API paid for developers)  
