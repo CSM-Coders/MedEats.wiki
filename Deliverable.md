@@ -5,7 +5,7 @@ Product Definition
 
 ## Section 1. Project Generalities
 
-Problem Description and Software Solution
+### Problem Description and Software Solution
 
 Problem Description
 
@@ -28,4 +28,24 @@ To solve this problem, the project proposes MedEats, a mobile application that c
 - Follow other users and interact with posts
 
 - This solution centralizes restaurant discovery and social recommendations in a single platform.
+
+## Project People and Roles
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Name | Institutional Email | Photo | Role
+-- | -- | -- | --
+Camilo Álvarez | camilo.alvarez@eafit.edu.co | (Add photo) | Backend Developer / Requirements Analyst
+Team Member 2 | email@eafit.edu.co | (Add photo) | Frontend Developer
+Team Member 3 | email@eafit.edu.co | (Add photo) | UI/UX Designer
+Team Member 4 | email@eafit.edu.co | (Add photo) | Project Manager / Documentation
+
+</body></html><!--EndFragment-->
+</body>
+</html>| Name           | Institutional Email                                               | Photo       | Role                                     |
+| -------------- | ----------------------------------------------------------------- | ----------- | ---------------------------------------- |
+| Camilo Álvarez | [[camilo.alvarez@eafit.edu.co](mailto:camilo.alvarez@eafit.edu.co)](mailto:camilo.alvarez@eafit.edu.co) | (Add photo) | Backend Developer / Requirements Analyst |
+| Team Member 2  | [[email@eafit.edu.co](mailto:email@eafit.edu.co)](mailto:email@eafit.edu.co)                   | (Add photo) | Frontend Developer                       |
+| Team Member 3  | [[email@eafit.edu.co](mailto:email@eafit.edu.co)](mailto:email@eafit.edu.co)                   | (Add photo) | UI/UX Designer                           |
+| Team Member 4  | [[email@eafit.edu.co](mailto:email@eafit.edu.co)](mailto:email@eafit.edu.co)                   | (Add photo) | Project Manager / Documentation          |
 
