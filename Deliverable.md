@@ -98,3 +98,16 @@ Interaction Process – Administrator
 2. The administrator manages restaurant data (add, update, delete).
 
 3. The administrator moderates user content if required.
+
+### Glossary of Terms
+
+| Term | Definition |
+|------|------------|
+| MedEats | Mobile application for restaurant discovery and social interaction. |
+| Foodie | A person interested in gastronomy and restaurant experiences. |
+| Marker | A point on the map representing a restaurant. |
+| Feed | A list of posts from users, similar to Instagram. |
+| Post | A publication containing images, videos, and text. |
+| AI-based Search | Search functionality using artificial intelligence to understand natural language queries. |
+| Review | A user’s opinion and rating of a restaurant. |
+| Profile | A personal page showing user information and posts. |
