@@ -114,6 +114,65 @@ Interaction Process – Administrator
 
 ### Functional Requirements (MedEats)
 
+To identify the main functional requirements of MedEats, several requirements elicitation techniques were applied. The objective was to understand the needs of potential users and stakeholders, and to define the scope of the system for the academic semester.
+
+Techniques Used
+
+#### 1. Brainstorming Sessions
+The development team conducted brainstorming sessions to propose features and functionalities for the application. These sessions helped to identify core features such as the interactive map, restaurant search, social feed, and user profiles.
+
+#### 2. Informal Interviews
+Informal interviews were conducted with students and potential users in Medellín to understand their needs when searching for restaurants and recommendations. Users expressed the need for an easy way to find restaurants, see real opinions, and share their experiences.
+
+#### 3. Competitive Analysis
+Existing applications such as Google Maps, Instagram, and Yelp were analyzed to identify common features and opportunities for differentiation. This analysis helped define the social and AI-based recommendation components of MedEats.
+
+#### 4. User Story Workshops
+User stories were created collaboratively by the team to describe how different users would interact with the system. These stories guided the identification of functional requirements.
+
+---
+
+### Participants
+
+| Name | Role | Email |
+|------|------|-------|
+| **[Team Member 1]** | Product Owner | [email] |
+| **[Team Member 2]** | Backend Developer | [email] |
+| **[Team Member 3]** | Mobile Developer | [email] |
+| **[Team Member 4]** | Requirements Analyst | [email] |
+
+---
+
+### Date and Duration
+The elicitation process was conducted during **[Month, Year]** in multiple sessions lasting approximately **[X] hours**.
+
+---
+
+### Evidence
+The following artifacts were generated during the elicitation process:
+- Meeting notes and brainstorming diagrams
+- Interview summaries
+- Competitive analysis document
+
+## Requirement Prioritization – MoSCoW Method
+
+To prioritize the functional requirements, the MoSCoW method was applied. This technique classifies requirements into four categories:
+
+- **Must (M):** Critical requirements that are mandatory for the system to work.
+- **Should (S):** Important requirements that add value but are not critical.
+- **Could (C):** Optional requirements that can be implemented if time and resources allow.
+- **Won’t (W):** Requirements that will not be implemented in this semester.
+
+### Prioritization Process
+
+The development team evaluated each requirement based on:
+- Academic scope and time constraints
+- Technical feasibility within the semester
+- User value and system impact
+- Complexity of implementation
+
+---
+
 | ID   | Requirement                                                                 | Priority |
 |------|------------------------------------------------------------------------------|----------|
 | FR01 | The system shall display a welcome screen when the user opens the application. | S |
@@ -140,3 +199,4 @@ Interaction Process – Administrator
 | FR22 | The system could provide an admin dashboard with analytics about user activity and restaurant interactions. | C |
 | FR23 | The system could provide AI-based restaurant recommendations based on user preferences and interaction history. | C |
 | FR24 | The system shall allow users to contact restaurants or the platform via WhatsApp deep links. | S |
+
