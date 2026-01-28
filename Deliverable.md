@@ -53,7 +53,9 @@ MedEats is intended for:
 
 Users are expected to have basic experience using smartphones and social media applications.
 
-![Diagrama de contexto](https://raw.github.com/CSM-Coders/MedEats/blob/main/images/diagrama_contexto.png)
+
+<img src="https://raw.github.com/CSM-Coders/MedEats/blob/main/images/diagrama_contexto.png" width="800">
+
 ---
 
 ### Software and Hardware Context
