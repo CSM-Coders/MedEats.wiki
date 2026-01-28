@@ -116,8 +116,6 @@ Users are expected to have basic experience using smartphones and social media a
 
 # Section 2. Requirements Elicitation
 
----
-
 ## 6. Requirements Elicitation Process
 
 To identify the main functional requirements of MedEats, several requirements elicitation techniques were applied. The objective was to understand the needs of potential users and stakeholders and define the system scope for the academic semester.
