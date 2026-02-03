@@ -161,15 +161,14 @@ To prioritize the functional requirements, the **MoSCoW method** was applied:
 
 | Name | Role | Email |
 |------|------|-------|
-| [Team Member 1] | Product Owner | [email] |
-| [Team Member 2] | Backend Developer | [email] |
-| [Team Member 3] | Mobile Developer | [email] |
-| [Team Member 4] | Requirements Analyst | [email] |
+| Camilo Alvarez  | choose Functional Requirements | calvarezv1@eafit.edu.co |
+| Matias Monsalve | Requirement Prioritization | mmonsalvr1@eafit.edu.co |
+| Samuel Calderon | choose Techniques Used | sscalderod@eafit.edu.co |
 
 ---
 
 ### Date and Duration
-The elicitation process was conducted during **[Month, Year]** in multiple sessions lasting approximately **[X] hours**.
+The elicitation process was conducted during **[January, 2026]** in multiple sessions lasting approximately **[10] hours**.
 
 ---
 
@@ -185,11 +184,11 @@ Artifacts generated:
 
 | ID | Requirement | Priority |
 |----|-------------|----------|
-| FR01 | The system shall display a welcome screen when the user opens the application. | S |
+| FR01 | The system shall display a welcome screen when the user opens the application. | C |
 | FR02 | The system shall allow users to register using email and password authentication. | M |
 | FR03 | The system shall allow registered users to log in using their credentials. | M |
 | FR04 | The system shall allow authenticated users to log out from the application. | S |
-| FR05 | The system shall display the map of Medellín with restaurant markers on the home screen. | S |
+| FR05 | The system shall display the map of Medellín with restaurant markers on the home screen. | M |
 | FR06 | The system shall allow users to search restaurants by name using the search bar. | M |
 | FR07 | The system shall allow users to search restaurants by food category using AI-based semantic search. | C |
 | FR08 | The system shall display restaurant details when a marker is selected. | M |
@@ -208,7 +207,7 @@ Artifacts generated:
 | FR21 | The system shall allow an administrator to moderate user-generated content. | S |
 | FR22 | The system could provide an admin analytics dashboard. | C |
 | FR23 | The system could provide AI-based restaurant recommendations. | C |
-| FR24 | The system shall allow users to contact restaurants via WhatsApp deep links. | S |
+| FR24 | The system shall allow users to contact restaurants via WhatsApp deep links. | C |
 
 ---
 
