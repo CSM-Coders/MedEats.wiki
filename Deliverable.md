@@ -37,7 +37,7 @@ This solution centralizes restaurant discovery and social recommendations in a s
 |------|--------------------|-------|------|
 | Camilo Álvarez | calvarezv1@eafit.edu.co | <img src="https://github.com/CSM-Coders/MedEats/blob/main/images/8af60829-c969-456e-a5c7-eb8e2ecdac5b.jpg?raw=true" width="300"> | Backend Developer / Requirements Analyst |
 | Matías Monsalve | mmonsalvr1@eafit.edu.co | <img src="https://github.com/CSM-Coders/MedEats/blob/main/images/Captura%20de%20pantalla%202026-01-28%20194427.png?raw=true" width="300"> | Frontend Developer |
-| Samuel Calderón | sscalderod@eafit.edu.co | (Add photo) | UI/UX Designer |
+| Samuel Calderón | sscalderod@eafit.edu.co | <img src="https://github.com/CSM-Coders/MedEats/blob/main/images/F61DF2C6-DA25-4F1B-9F10-18F54EE33C31_1_105_c.jpeg" width="300"> | UI/UX Designer |
 
 ---
 
