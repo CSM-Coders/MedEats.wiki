@@ -318,7 +318,8 @@ Represents a system administrator responsible for managing restaurant data and m
 ---
 
 ### Domain Diagram
-**[To be added: Class Diagram or Entity-Relationship Diagram]**
+<img width="708" height="747" alt="image" src="https://github.com/user-attachments/assets/dace973d-607f-4cd8-8275-d45850caceb4" />
+
 
 ---
 
