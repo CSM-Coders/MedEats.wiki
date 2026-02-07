@@ -408,11 +408,10 @@ This architecture was selected because:
 
 # 5.1 Prototype 
 
-<iframe width="800" height="450"
-src="https://eafit-my.sharepoint.com/personal/calvarezv1_eafit_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fcalvarezv1%5Feafit%5Fedu%5Fco%2FDocuments%2FScreen%20Recording%202026%2D02%2D07%20at%201%2E02%2E05%E2%80%AFPM%2Emov&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E9b2a4f65%2D7173%2D4156%2Db1fe%2D779bfe0ca59b"
-frameborder="0"
-allowfullscreen>
-</iframe>
+<video width="800" controls>
+  <source src="https://eafit-my.sharepoint.com/personal/calvarezv1_eafit_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fcalvarezv1%5Feafit%5Fedu%5Fco%2FDocuments%2FScreen%20Recording%202026%2D02%2D07%20at%201%2E02%2E05%E2%80%AFPM%2Emov&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E9b2a4f65%2D7173%2D4156%2Db1fe%2D779bfe0ca59b">
+</video>
+
 
 # 5.2 prototype test 
 
