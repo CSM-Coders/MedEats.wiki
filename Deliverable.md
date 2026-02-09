@@ -459,3 +459,6 @@ Verificar si el usuario entiende cómo aplicar y quitar filtros.
 Resultado:
 El usuario logró ubicar el buscador y escribir su solicitud, aunque en el prototipo todavía no está implementado la funcionalidad de esta sección.
 
+Sugerencias del usuario:
+Implementar filtros para buscar por precio y por cercanía. 
+Implementar un sistema de recomendación según los gustos del usuario.
