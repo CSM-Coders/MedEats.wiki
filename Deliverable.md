@@ -413,6 +413,49 @@ Prototype video
 </a>
 
 
-# 5.2 prototype test 
+# 5.2 Prototype test 
 
+Escenario 1 – Buscar un restaurante
+
+Tarea:
+Encontrar un restaurante para almorzar en Medellín utilizando la aplicación.
+
+Objetivo de evaluación:
+
+Identificar si el usuario reconoce la pantalla principal.
+
+Evaluar si encuentra fácilmente la función de búsqueda o exploración.
+
+Resultado:
+El usuario logró ubicar la sección de exploración y comprender el listado de restaurantes. Aunque le gustaría que haya una función parecida a "Street View" para ubicarse mejor.
+
+Escenario 2 – Ver información del restaurante
+
+Tarea:
+Ingresar al perfil de un restaurante y revisar su información.
+
+Objetivo de evaluación:
+
+Validar si el usuario puede acceder a detalles del restaurante.
+
+Verificar comprensión de rating, ubicación e imágenes.
+
+Resultado:
+El usuario pudo acceder sin dificultad a la información del restaurante y entender los elementos visuales presentados. Aunque desea ver los comentarios de los ratings, desde 1 estrella hasta 5 estrellas.
+
+Escenario 3 – Buscar restaurantes por tipo de comida
+
+Tarea:
+Encontrar restaurantes de comida italiana utilizando los filtros de la aplicación.
+
+Objetivo de evaluación:
+
+Validar si el usuario identifica la opción de filtrar por tipo de comida.
+
+Evaluar la claridad de los filtros de categorías gastronómicas.
+
+Verificar si el usuario entiende cómo aplicar y quitar filtros.
+
+Resultado:
+El usuario logró ubicar el buscador y escribir su solicitud, aunque en el prototipo todavía no está implementado la funcionalidad de esta sección.
 
