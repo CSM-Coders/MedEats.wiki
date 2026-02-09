@@ -390,7 +390,13 @@ The architecture of MedEats is divided into the following components:
 
 # 4.5 System Component Diagram
 
-**[To be added: System Component Diagram]**
+<img width="745" height="647" alt="componentes medeats drawio" src="https://github.com/user-attachments/assets/def3b924-0f05-47e2-90d7-a5801e7c8f4d" />
+
+La arquitectura propuesta sigue un enfoque cliente-servidor basado en servicios, adecuado para aplicaciones móviles escalables. El cliente móvil desarrollado en React Native se comunica con una API REST central implementada en Django. Esta API actúa como punto de entrada único y orquestador de los diferentes servicios del sistema.
+La separación en servicios permite: Escalabilidad futura del sistema, mantenimiento independiente de funcionalidades y mejor organización del código.
+MongoDB Atlas fue seleccionado como base de datos por su flexibilidad para manejar datos no estructurados como publicaciones, reseñas e imágenes.
+El uso de servicios externos como APIs de mapas y proveedores de IA permite integrar funcionalidades avanzadas sin aumentar la complejidad del backend.
+Esta arquitectura cumple los requisitos no funcionales de: Escalabilidad, seguridad, mantenibilidad y rendimiento.
 
 ---
 
