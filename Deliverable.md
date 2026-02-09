@@ -232,17 +232,27 @@ The elicitation process was conducted during **[January, 2026]** in multiple ses
 
 ### US05 – Display Restaurants on Map
 
-**Description:** As a user I want to see restaurants displayed on a map so I can discover food places visually
+**Description:**  
+As a user I want to see restaurants displayed on a map so I can discover food places visually
 
-**Related FR:** FR05, FR09
+**Related FR:**  
+FR05, FR09
 
-**Tasks:** Integrate Google Maps API, Display restaurant markers, Center map on Medellín
+**Tasks:**  
+- Integrate Google Maps API  
+- Display restaurant markers  
+- Center map on Medellín  
 
-**Acceptance Criteria:** Map loads correctly on home screen, Restaurant markers are visible, Map interaction does not block UI
+**Acceptance Criteria:**  
+- Map loads correctly on home screen  
+- Restaurant markers are visible  
+- Map interaction does not block UI  
 
-**Effort Estimation:** 5 Story Points
+**Effort Estimation:**  
+5 Story Points  
 
-**Responsible:** Frontend Developer
+**Responsible:**  
+Frontend Developer
 
 ### US06 – Search Restaurants by Name
 
@@ -290,6 +300,51 @@ FR07
 **Responsible:**  
 Backend Developer
 
+### US08 – View Restaurant Details from Map
+
+**Description:**  
+As a user I want to see restaurant details when selecting a marker so I can learn more about the place
+
+**Related FR:**  
+FR08
+
+**Tasks:**  
+- Enable marker selection  
+- Open restaurant detail screen  
+- Pass restaurant ID correctly  
+
+**Acceptance Criteria:**  
+- Selecting a marker opens restaurant details  
+- Correct restaurant information is displayed  
+
+**Effort Estimation:**  
+3 Story Points  
+
+**Responsible:**  
+Frontend Developer
+
+### US09 – Filter Restaurants
+
+**Description:**  
+As a user I want to filter restaurants by category, rating, or distance so I can find relevant options
+
+**Related FR:**  
+FR10
+
+**Tasks:**  
+- Implement filter UI  
+- Apply filters to restaurant list  
+- Update map markers  
+
+**Acceptance Criteria:**  
+- Filters correctly update displayed restaurants  
+- Filters can be combined  
+
+**Effort Estimation:**  
+3 Story Points  
+
+**Responsible:**  
+Frontend Developer
 
 ---
 # Section 4. Architecture Design
