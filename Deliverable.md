@@ -346,6 +346,53 @@ FR10
 **Responsible:**  
 Frontend Developer
 
+### US10 – View Social Feed
+
+**Description:**  
+As a user I want to see posts from followed users so I can discover restaurant recommendations
+
+**Related FR:**  
+FR11
+
+**Tasks:**  
+- Create feed screen layout  
+- Display mock post data  
+- Enable scrolling and basic interactions  
+
+**Acceptance Criteria:**  
+- Feed displays posts from followed users  
+- Feed loads correctly without errors  
+
+**Effort Estimation:**  
+3 Story Points  
+
+**Responsible:**  
+UI/UX Designer
+
+### US11 – Create Social Post
+
+**Description:**  
+As a user I want to create posts with images, videos, ratings, and comments so I can share my experience
+
+**Related FR:**  
+FR12
+
+**Tasks:**  
+- Create post creation screen  
+- Enable image and video upload  
+- Allow rating input and text comments  
+- Submit post data  
+
+**Acceptance Criteria:**  
+- User can create and publish a post  
+- Post appears in the social feed after publishing  
+
+**Effort Estimation:**  
+5 Story Points  
+
+**Responsible:**  
+Frontend Developer
+
 ---
 # Section 4. Architecture Design
 
