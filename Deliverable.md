@@ -228,7 +228,70 @@ The elicitation process was conducted during **[January, 2026]** in multiple ses
 - **Differentiation:** MedEats includes a social feed, followers, multimedia content, and AI-based search focused on Medellín.
 
 # Section 3. User Story Mapping and Backlog
+## Sprint 1 Planing
 
+### US05 – Display Restaurants on Map
+
+**Description:** As a user I want to see restaurants displayed on a map so I can discover food places visually
+
+**Related FR:** FR05, FR09
+
+**Tasks:** Integrate Google Maps API, Display restaurant markers, Center map on Medellín
+
+**Acceptance Criteria:** Map loads correctly on home screen, Restaurant markers are visible, Map interaction does not block UI
+
+**Effort Estimation:** 5 Story Points
+
+**Responsible:** Frontend Developer
+
+### US06 – Search Restaurants by Name
+
+**Description:**  
+As a user I want to search restaurants by name so I can find specific places easily
+
+**Related FR:**  
+FR06
+
+**Tasks:**  
+- Add search bar to home screen  
+- Filter restaurants by name  
+- Update results dynamically  
+
+**Acceptance Criteria:**  
+- Search returns matching restaurants  
+- Results update in real time  
+
+**Effort Estimation:**  
+3 Story Points  
+
+**Responsible:**  
+Frontend Developer
+
+### US07 – AI-Based Restaurant Search
+
+**Description:**  
+As a user I want to search restaurants by food category using AI so I receive smarter results
+
+**Related FR:**  
+FR07
+
+**Tasks:**  
+- Implement semantic search logic  
+- Integrate AI search service  
+- Display AI-based results  
+
+**Acceptance Criteria:**  
+- Food category searches return relevant restaurants  
+- Results improve discovery experience  
+
+**Effort Estimation:**  
+5 Story Points  
+
+**Responsible:**  
+Backend Developer
+
+
+---
 # Section 4. Architecture Design
 
 # 4.1 Scope (MVP Scope Definition)
