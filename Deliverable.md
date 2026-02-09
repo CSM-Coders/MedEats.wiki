@@ -172,14 +172,6 @@ The elicitation process was conducted during **[January, 2026]** in multiple ses
 
 ---
 
-### Evidence
-Artifacts generated:
-- Meeting notes and brainstorming diagrams  
-- Interview summaries  
-- Competitive analysis document  
-
----
-
 ## Functional Requirements Table
 
 | ID | Requirement | Priority |
