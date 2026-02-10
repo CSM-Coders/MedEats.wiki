@@ -232,7 +232,7 @@ The elicitation process was conducted during **[January, 2026]** in multiple ses
 
 <img width="1280" height="488" alt="image" src="https://github.com/user-attachments/assets/3b305c9e-2a33-4246-a82d-a6b755832245" />
 
-## Sprint 1 Planing
+## Sprint 1 Planning
 
 ### US05 – Display Restaurants on Map
 
