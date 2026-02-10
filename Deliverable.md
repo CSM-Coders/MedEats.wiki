@@ -549,11 +549,12 @@ The architecture of MedEats is divided into the following components:
 
 <img width="745" height="647" alt="componentes medeats drawio" src="https://github.com/user-attachments/assets/def3b924-0f05-47e2-90d7-a5801e7c8f4d" />
 
-La arquitectura propuesta sigue un enfoque cliente-servidor basado en servicios, adecuado para aplicaciones móviles escalables. El cliente móvil desarrollado en React Native se comunica con una API REST central implementada en Django. Esta API actúa como punto de entrada único y orquestador de los diferentes servicios del sistema.
-La separación en servicios permite: Escalabilidad futura del sistema, mantenimiento independiente de funcionalidades y mejor organización del código.
-MongoDB Atlas fue seleccionado como base de datos por su flexibilidad para manejar datos no estructurados como publicaciones, reseñas e imágenes.
-El uso de servicios externos como APIs de mapas y proveedores de IA permite integrar funcionalidades avanzadas sin aumentar la complejidad del backend.
-Esta arquitectura cumple los requisitos no funcionales de: Escalabilidad, seguridad, mantenibilidad y rendimiento.
+The proposed architecture follows a service-based client-server approach, suitable for scalable mobile applications. The mobile client developed in React Native communicates with a central REST API implemented in Django. This API acts as a single entry point and orchestrator for the different services in the system.
+The separation into services allows for: Future scalability of the system, independent maintenance of functionalities, and better organization of the code.
+MongoDB Atlas was selected as the database due to its flexibility in handling unstructured data such as publications, reviews, and images.
+The use of external services such as map APIs and AI providers allows for the integration of advanced functionalities without increasing the complexity of the backend.
+This architecture meets the non-functional requirements of scalability, security, maintainability, and performance.
+
 
 ---
 
@@ -578,50 +579,52 @@ Prototype video
 
 # 5.2 Prototype test 
 
-Escenario 1 – Buscar un restaurante
+Scenario 1 – Searching for a restaurant
 
-Tarea:
-Encontrar un restaurante para almorzar en Medellín utilizando la aplicación.
+Task:
+Find a restaurant for lunch in Medellín using the app.
 
-Objetivo de evaluación:
+Evaluation objective:
 
-Identificar si el usuario reconoce la pantalla principal.
+Identify whether the user recognizes the main screen.
 
-Evaluar si encuentra fácilmente la función de búsqueda o exploración.
+Assess whether they can easily find the search or browse function.
 
-Resultado:
-El usuario logró ubicar la sección de exploración y comprender el listado de restaurantes. Aunque le gustaría que haya una función parecida a "Street View" para ubicarse mejor.
+Result:
+The user was able to locate the browse section and understand the list of restaurants. However, they would like there to be a feature similar to “Street View” to better locate themselves.
 
-Escenario 2 – Ver información del restaurante
+Scenario 2 – View restaurant information
 
-Tarea:
-Ingresar al perfil de un restaurante y revisar su información.
+Task:
+Access a restaurant's profile and review its information.
 
-Objetivo de evaluación:
+Evaluation objective:
 
-Validar si el usuario puede acceder a detalles del restaurante.
+Validate whether the user can access restaurant details.
 
-Verificar comprensión de rating, ubicación e imágenes.
+Verify understanding of ratings, location, and images.
 
-Resultado:
-El usuario pudo acceder sin dificultad a la información del restaurante y entender los elementos visuales presentados. Aunque desea ver los comentarios de los ratings, desde 1 estrella hasta 5 estrellas.
+Result:
+The user was able to access the restaurant information without difficulty and understand the visual elements presented. However, they would like to see the comments for the ratings, from 1 star to 5 stars.
 
-Escenario 3 – Buscar restaurantes por tipo de comida
+Scenario 3 – Search for restaurants by type of food
 
-Tarea:
-Encontrar restaurantes de comida italiana utilizando los filtros de la aplicación.
+Task:
+Find Italian restaurants using the app's filters.
 
-Objetivo de evaluación:
+Evaluation objective:
 
-Validar si el usuario identifica la opción de filtrar por tipo de comida.
+Validate whether the user identifies the option to filter by type of food.
 
-Evaluar la claridad de los filtros de categorías gastronómicas.
+Evaluate the clarity of the food category filters.
 
-Verificar si el usuario entiende cómo aplicar y quitar filtros.
+Verify whether the user understands how to apply and remove filters.
 
-Resultado:
-El usuario logró ubicar el buscador y escribir su solicitud, aunque en el prototipo todavía no está implementado la funcionalidad de esta sección.
+Result:
+The user was able to locate the search engine and type in their request, although the functionality of this section has not yet been implemented in the prototype.
 
-Sugerencias del usuario:
-Implementar filtros para buscar por precio y por cercanía. 
-Implementar un sistema de recomendación según los gustos del usuario.
+User suggestions
+: 
+
+Implement filters to search based on price and proximity. 
+Implement a recommendation system based on the user preferences.
