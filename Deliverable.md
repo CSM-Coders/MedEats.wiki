@@ -228,9 +228,11 @@ The elicitation process was conducted during **[January, 2026]** in multiple ses
 - **Differentiation:** MedEats includes a social feed, followers, multimedia content, and AI-based search focused on Medellín.
 
 # Section 3. User Story Mapping and Backlog
-## Sprint 1 Planing
+## Story Mapping
 
 <img width="1280" height="488" alt="image" src="https://github.com/user-attachments/assets/3b305c9e-2a33-4246-a82d-a6b755832245" />
+
+## Sprint 1 Planing
 
 ### US05 – Display Restaurants on Map
 
