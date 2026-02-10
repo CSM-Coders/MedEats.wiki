@@ -64,7 +64,7 @@ Users are expected to have basic experience using smartphones and social media a
 - Smartphones and tablets with GPS and internet connection  
 
 **Software Context:**
-- Mobile application developed using **Flutter**
+- Mobile application developed using **React Native**
 - Backend server providing a **REST API**
 - Database system (**MongoDB**)
 - **Google Maps API** for geolocation
@@ -492,7 +492,7 @@ The architecture of MedEats is divided into the following components:
 
 ## Mobile Application (Frontend)
 **Description:** User interface for interacting with the system.  
-**Technology:** Flutter (Dart)  
+**Technology:** React Native  
 **Responsibilities:**
 - Display map and restaurant markers
 - User authentication UI
