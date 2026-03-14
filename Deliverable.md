@@ -720,107 +720,199 @@ The value proposition of MedEats is to **bring together geographic restaurant ex
 - future scalability toward personalized and social recommendations.
 
 ---
-
 ## 2. Manual Functional Testing – Sprint 1
 
-Sprint 1 user stories are directly connected to the MVP functionalities currently implemented in the **Home** module, especially those related to the map, markers, search, and geolocation.
+According to the real Sprint 1 planning in the project backlog, the user stories for this sprint are **US05 to US11**.
 
-### Suggested User Stories for Sprint 1
+### US05 – Display Restaurants on Map
+**Description:**  
+As a user I want to see restaurants displayed on a map so I can discover food places visually.
 
-#### US01 – View restaurants on the map
-**As a** MedEats user  
-**I want** to see restaurants displayed on a map of Medellín  
-**So that** I can discover food options visually and quickly.
+**Related Functional Requirements:**  
+FR05, FR09
 
 **Acceptance Criteria**
-- Given that the user opens the Home screen, when the application loads successfully, a map centered on Medellín must be displayed with restaurant markers.
-- Given that restaurants are loaded in the system or mock data, when the map is rendered, markers must appear at their corresponding locations.
+- Map loads correctly on the home screen.
+- Restaurant markers are visible.
+- Map interaction does not block the UI.
 
-**Test Cases**
+**Manual Test Cases**
 
-**TC-01.1** Verify map loading on Home  
-- **Precondition:** The app is installed and opened.  
-- **Steps:** Open the Home screen.  
-- **Expected Result:** A map of Medellín is displayed.
+**TC-US05-01 – Verify map loading**  
+- **Precondition:** The application is installed and opened.
+- **Steps:** Open the Home screen.
+- **Expected Result:** The map is displayed correctly.
 
-**TC-01.2** Verify marker display  
-- **Precondition:** Home screen loaded correctly.  
-- **Steps:** Observe the initial map view.  
-- **Expected Result:** Restaurant markers are displayed on the map.
+**TC-US05-02 – Verify restaurant markers**  
+- **Precondition:** Home screen is loaded.
+- **Steps:** Observe the map.
+- **Expected Result:** Restaurant markers are visible on the map.
+
+**TC-US05-03 – Verify map interaction**  
+- **Precondition:** Map is displayed.
+- **Steps:** Pan and zoom the map.
+- **Expected Result:** The map responds correctly and the UI does not freeze.
 
 ---
 
-#### US02 – Search restaurants by name or category
-**As a** user  
-**I want** to search restaurants by name or category  
-**So that** I can find food options faster.
+### US06 – Search Restaurants by Name
+**Description:**  
+As a user I want to search restaurants by name so I can find specific places easily.
+
+**Related Functional Requirements:**  
+FR06
 
 **Acceptance Criteria**
-- Given that the user is on the Home screen, when they type the name of a restaurant into the search bar, related results must be filtered and displayed.
-- Given that the user is on the Home screen, when they type a food category, restaurants related to that category must be shown.
+- Search returns matching restaurants.
+- Results update in real time.
 
-**Test Cases**
+**Manual Test Cases**
 
-**TC-02.1** Search by existing restaurant name  
-- **Precondition:** Home screen loaded.  
-- **Steps:** Enter the name of an existing restaurant.  
-- **Expected Result:** The map filters or focuses on the matching restaurant.
+**TC-US06-01 – Search by exact restaurant name**  
+- **Precondition:** Home screen is loaded.
+- **Steps:** Type the exact name of an existing restaurant.
+- **Expected Result:** Matching restaurant is displayed.
 
-**TC-02.2** Search by existing category  
-- **Precondition:** Home screen loaded.  
-- **Steps:** Enter a valid category such as burgers, sushi, or coffee.  
-- **Expected Result:** The system shows restaurants related to that category.
+**TC-US06-02 – Search updates dynamically**  
+- **Precondition:** Search bar is visible.
+- **Steps:** Type a restaurant name progressively.
+- **Expected Result:** Results update in real time as the user types.
 
-**TC-02.3** Search with no matches  
-- **Precondition:** Home screen loaded.  
-- **Steps:** Enter a non-existing search term.  
-- **Expected Result:** No results are shown and the app does not crash.
+**TC-US06-03 – Search with no matches**  
+- **Precondition:** Home screen is loaded.
+- **Steps:** Type a non-existing restaurant name.
+- **Expected Result:** No matching restaurants are shown and the app does not crash.
 
 ---
 
-#### US03 – View basic restaurant information from the map
-**As a** user  
-**I want** to tap a marker and view basic restaurant information  
-**So that** I can decide whether I want to explore it further.
+### US07 – AI-Based Restaurant Search
+**Description:**  
+As a user I want to search restaurants by food category using AI so I receive smarter results.
+
+**Related Functional Requirements:**  
+FR07
 
 **Acceptance Criteria**
-- Given that the user can see markers on the map, when they tap one of them, a card with basic restaurant information must appear.
-- Given that the restaurant card is opened, when the user reviews it, they must see the image, rating, and category.
+- Food category searches return relevant restaurants.
+- Results improve the discovery experience.
 
-**Test Cases**
+**Manual Test Cases**
 
-**TC-03.1** Display popup when tapping a marker  
-- **Precondition:** Home screen loaded with visible markers.  
-- **Steps:** Tap a marker.  
-- **Expected Result:** A restaurant card appears.
+**TC-US07-01 – Search by food category**  
+- **Precondition:** Search feature is available.
+- **Steps:** Enter a food category such as sushi, burgers, or coffee.
+- **Expected Result:** Relevant restaurants are displayed.
 
-**TC-03.2** Verify popup information  
-- **Precondition:** Restaurant card is open.  
-- **Steps:** Review the displayed content.  
-- **Expected Result:** The image, rating, category, and action button are visible.
+**TC-US07-02 – Verify relevance of results**  
+- **Precondition:** Category search is executed.
+- **Steps:** Review the returned restaurants.
+- **Expected Result:** The returned options are related to the requested category.
 
 ---
 
-#### US04 – View the user’s current location
-**As a** user  
-**I want** to allow access to my location  
-**So that** I can see where I am on the map and navigate more easily.
+### US08 – View Restaurant Details from Map
+**Description:**  
+As a user I want to see restaurant details when selecting a marker so I can learn more about the place.
+
+**Related Functional Requirements:**  
+FR08
 
 **Acceptance Criteria**
-- Given that the user opens the app for the first time, when the system requests location permission and the user accepts, their current location must be shown on the map.
-- Given that the user has already granted permission, when they press the navigation button, the map must recenter on their current position.
+- Selecting a marker opens restaurant details.
+- Correct restaurant information is displayed.
 
-**Test Cases**
+**Manual Test Cases**
 
-**TC-04.1** Accept location permission  
-- **Precondition:** Newly installed app or permissions reset.  
-- **Steps:** Open Home and accept the location permission request.  
-- **Expected Result:** The current location indicator appears on the map.
+**TC-US08-01 – Open details from marker**  
+- **Precondition:** Map with restaurant markers is displayed.
+- **Steps:** Tap a restaurant marker.
+- **Expected Result:** Restaurant details are opened.
 
-**TC-04.2** Recenter on current location  
-- **Precondition:** Location enabled.  
-- **Steps:** Press the navigation button on the map.  
-- **Expected Result:** The map centers on the user’s current location.
+**TC-US08-02 – Verify correct restaurant information**  
+- **Precondition:** Restaurant details are displayed.
+- **Steps:** Compare selected marker with displayed information.
+- **Expected Result:** The displayed information matches the selected restaurant.
+
+---
+
+### US09 – Filter Restaurants
+**Description:**  
+As a user I want to filter restaurants by category, rating, or distance so I can find relevant options.
+
+**Related Functional Requirements:**  
+FR10
+
+**Acceptance Criteria**
+- Filters correctly update displayed restaurants.
+- Filters can be combined.
+
+**Manual Test Cases**
+
+**TC-US09-01 – Filter by category**  
+- **Precondition:** Restaurant list or markers are visible.
+- **Steps:** Apply a category filter.
+- **Expected Result:** Only restaurants matching the category are displayed.
+
+**TC-US09-02 – Filter by rating**  
+- **Precondition:** Filter controls are available.
+- **Steps:** Apply a rating filter.
+- **Expected Result:** Only restaurants matching the selected rating criteria are displayed.
+
+**TC-US09-03 – Combine filters**  
+- **Precondition:** Multiple filter options are available.
+- **Steps:** Apply category and rating filters together.
+- **Expected Result:** Results are updated correctly using both filters.
+
+---
+
+### US10 – View Social Feed
+**Description:**  
+As a user I want to see posts from followed users so I can discover restaurant recommendations.
+
+**Related Functional Requirements:**  
+FR11
+
+**Acceptance Criteria**
+- Feed displays posts from followed users.
+- Feed loads correctly without errors.
+
+**Manual Test Cases**
+
+**TC-US10-01 – Load social feed**  
+- **Precondition:** User is authenticated and has access to feed.
+- **Steps:** Open the Feed screen.
+- **Expected Result:** Posts are displayed without errors.
+
+**TC-US10-02 – Verify content origin**  
+- **Precondition:** Feed is loaded.
+- **Steps:** Review displayed posts.
+- **Expected Result:** Posts correspond to followed users.
+
+---
+
+### US11 – Create Social Post
+**Description:**  
+As a user I want to create posts with images, videos, ratings, and comments so I can share my experience.
+
+**Related Functional Requirements:**  
+FR12
+
+**Acceptance Criteria**
+- User can create and publish a post.
+- Post appears in the social feed after publishing.
+
+**Manual Test Cases**
+
+**TC-US11-01 – Create a new post**  
+- **Precondition:** User is authenticated.
+- **Steps:** Open post creation screen, add content, and publish.
+- **Expected Result:** The post is created successfully.
+
+**TC-US11-02 – Verify published post in feed**  
+- **Precondition:** A new post has been published.
+- **Steps:** Open the social feed.
+- **Expected Result:** The newly created post appears in the feed.
+
 
 ---
 
@@ -898,18 +990,17 @@ As a software quality improvement, it is recommended to configure a continuous i
 ## 4. MVP V1 Development – Sprint 1
 
 ### Functional Compliance
-The MedEats MVP V1, in its current state, mainly fulfills the functionalities of the Home module. In particular, it includes:
 
-- an interactive map centered on Medellín;
-- mock restaurants with markers;
-- search by name and category;
-- GPS permission and usage;
-- recentering on the user’s location;
-- a popup with basic restaurant information.
+The Sprint 1 backlog includes the following user stories:
+- US05 – Display Restaurants on Map
+- US06 – Search Restaurants by Name
+- US07 – AI-Based Restaurant Search
+- US08 – View Restaurant Details from Map
+- US09 – Filter Restaurants
+- US10 – View Social Feed
+- US11 – Create Social Post
 
-These features align directly with the functional requirements defined in Deliverable 1, especially those related to map display, restaurant search, and basic restaurant information.
-
-It is also important to clarify that the **Feed**, **Create**, **Profile**, and **Restaurant Detail** modules are still pending, so the real scope of Sprint 1 is focused on a first functional validation of restaurant discovery from the Home screen.
+These user stories represent the functional scope planned for Sprint 1 and are directly linked to functional requirements FR05 to FR12.
 
 ### Technical Development Management
 The repository is clearly divided into frontend mobile and backend components:
