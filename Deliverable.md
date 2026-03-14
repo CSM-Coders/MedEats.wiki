@@ -632,3 +632,292 @@ User suggestions
 
 Implement filters to search based on price and proximity. 
 Implement a recommendation system based on the user preferences.
+
+---
+
+# Sprint 1 – Master Document Adapted for **MedEats**
+
+## 1. Business Case – First Version
+
+### 1.1 Business Description
+
+#### Business Description
+MedEats is a mobile application focused on helping users discover restaurants in Medellín. Its main purpose is to centralize restaurant search, map visualization, and social interaction around food experiences in a single platform. The project was created because users currently need to switch between multiple platforms such as Google Maps, Instagram, TikTok, and personal recommendations in order to decide where to eat, which causes information to be scattered, unstructured, and difficult to compare.
+
+#### Mission
+To help residents and tourists in Medellín discover restaurants and food experiences through an intuitive mobile application that combines geolocation, intelligent search, and social interaction.
+
+#### Vision
+To become the leading platform in Medellín for discovering, exploring, and sharing food experiences by integrating reliable information, real-time location, and community-driven recommendations.
+
+---
+
+### 1.2 Market Analysis
+
+#### Market Research
+The preliminary market analysis is based on the problem identified in Deliverable 1: restaurant-related information is currently fragmented across different platforms, each solving only part of the problem. Google Maps provides location and basic reviews, while Instagram and TikTok are more focused on visual and social content. However, none of these platforms properly centralize geographic restaurant exploration together with the social food experience in Medellín.
+
+From this perspective, MedEats can differentiate itself through three key elements:
+
+1. An interactive map focused on Medellín.  
+2. Restaurant search by name or food category.  
+3. A social food layer for sharing reviews, photos, and experiences.
+
+#### Market Segmentation
+The target market can be divided into the following segments:
+
+**1. Medellín residents**  
+People who want to discover new restaurants, compare nearby options, and explore different food categories.
+
+**2. Tourists and visitors**  
+Users who do not know the city well and need a visual, fast, and reliable way to find places to eat.
+
+**3. Foodies and food content creators**  
+Users interested not only in finding restaurants, but also in sharing opinions, photos, videos, and recommendations with others.
+
+#### Target Customers
+The primary target customer for MedEats is a mobile user with basic knowledge of apps and social media who wants to find restaurants in a more efficient and visual way. Their main needs are:
+
+- discovering nearby or relevant restaurants;
+- filtering or searching by type of food;
+- viewing basic information before making a decision;
+- relying on other users’ experiences;
+- reducing the time spent searching across multiple platforms.
+
+---
+
+### 1.3 Product or Service
+
+#### Product / Service Description
+MedEats is a mobile application developed with **React Native + Expo** for the frontend and **Django + Django REST Framework + PostgreSQL** for the backend. Its architecture includes a mobile app connected to a REST API and map/geolocation services.
+
+For the general product scope, Deliverable 1 defines functionalities such as:
+
+- displaying restaurants on an interactive map;
+- searching restaurants by name;
+- searching by category or type of food;
+- viewing restaurant details;
+- sharing reviews and content;
+- following other users and interacting socially.
+
+However, for **Sprint 1**, the MVP V1 is focused on the **Home** module, which currently includes:
+
+- a map centered on Medellín;
+- mock restaurants displayed on the map;
+- map markers;
+- search by name and category;
+- location permission request;
+- current user location;
+- a button to recenter the map;
+- a popup showing image, rating, category, and access to details.
+
+#### Value Proposition
+The value proposition of MedEats is to **bring together geographic restaurant exploration and social food interaction in a single mobile application**, reducing information fragmentation and improving user decision-making. Its main differentiators compared to general-purpose platforms are:
+
+- a local focus on Medellín;
+- a visual mobile experience based on maps;
+- restaurant-oriented search;
+- future scalability toward personalized and social recommendations.
+
+---
+
+## 2. Manual Functional Testing – Sprint 1
+
+Sprint 1 user stories are directly connected to the MVP functionalities currently implemented in the **Home** module, especially those related to the map, markers, search, and geolocation.
+
+### Suggested User Stories for Sprint 1
+
+#### US01 – View restaurants on the map
+**As a** MedEats user  
+**I want** to see restaurants displayed on a map of Medellín  
+**So that** I can discover food options visually and quickly.
+
+**Acceptance Criteria**
+- Given that the user opens the Home screen, when the application loads successfully, a map centered on Medellín must be displayed with restaurant markers.
+- Given that restaurants are loaded in the system or mock data, when the map is rendered, markers must appear at their corresponding locations.
+
+**Test Cases**
+
+**TC-01.1** Verify map loading on Home  
+- **Precondition:** The app is installed and opened.  
+- **Steps:** Open the Home screen.  
+- **Expected Result:** A map of Medellín is displayed.
+
+**TC-01.2** Verify marker display  
+- **Precondition:** Home screen loaded correctly.  
+- **Steps:** Observe the initial map view.  
+- **Expected Result:** Restaurant markers are displayed on the map.
+
+---
+
+#### US02 – Search restaurants by name or category
+**As a** user  
+**I want** to search restaurants by name or category  
+**So that** I can find food options faster.
+
+**Acceptance Criteria**
+- Given that the user is on the Home screen, when they type the name of a restaurant into the search bar, related results must be filtered and displayed.
+- Given that the user is on the Home screen, when they type a food category, restaurants related to that category must be shown.
+
+**Test Cases**
+
+**TC-02.1** Search by existing restaurant name  
+- **Precondition:** Home screen loaded.  
+- **Steps:** Enter the name of an existing restaurant.  
+- **Expected Result:** The map filters or focuses on the matching restaurant.
+
+**TC-02.2** Search by existing category  
+- **Precondition:** Home screen loaded.  
+- **Steps:** Enter a valid category such as burgers, sushi, or coffee.  
+- **Expected Result:** The system shows restaurants related to that category.
+
+**TC-02.3** Search with no matches  
+- **Precondition:** Home screen loaded.  
+- **Steps:** Enter a non-existing search term.  
+- **Expected Result:** No results are shown and the app does not crash.
+
+---
+
+#### US03 – View basic restaurant information from the map
+**As a** user  
+**I want** to tap a marker and view basic restaurant information  
+**So that** I can decide whether I want to explore it further.
+
+**Acceptance Criteria**
+- Given that the user can see markers on the map, when they tap one of them, a card with basic restaurant information must appear.
+- Given that the restaurant card is opened, when the user reviews it, they must see the image, rating, and category.
+
+**Test Cases**
+
+**TC-03.1** Display popup when tapping a marker  
+- **Precondition:** Home screen loaded with visible markers.  
+- **Steps:** Tap a marker.  
+- **Expected Result:** A restaurant card appears.
+
+**TC-03.2** Verify popup information  
+- **Precondition:** Restaurant card is open.  
+- **Steps:** Review the displayed content.  
+- **Expected Result:** The image, rating, category, and action button are visible.
+
+---
+
+#### US04 – View the user’s current location
+**As a** user  
+**I want** to allow access to my location  
+**So that** I can see where I am on the map and navigate more easily.
+
+**Acceptance Criteria**
+- Given that the user opens the app for the first time, when the system requests location permission and the user accepts, their current location must be shown on the map.
+- Given that the user has already granted permission, when they press the navigation button, the map must recenter on their current position.
+
+**Test Cases**
+
+**TC-04.1** Accept location permission  
+- **Precondition:** Newly installed app or permissions reset.  
+- **Steps:** Open Home and accept the location permission request.  
+- **Expected Result:** The current location indicator appears on the map.
+
+**TC-04.2** Recenter on current location  
+- **Precondition:** Location enabled.  
+- **Steps:** Press the navigation button on the map.  
+- **Expected Result:** The map centers on the user’s current location.
+
+---
+
+### Test Execution and Bug Reporting
+Manual functional tests were executed on the implemented MVP V1 functionalities of the Home module. The tests focused on map loading, marker visualization, search by name/category, restaurant popup display, and geolocation usage. Evidence should be attached through screenshots, recordings, or issue links in the project management tool.
+
+### Traceability Between User Stories, Test Cases, and Bugs
+Each test case is directly associated with a Sprint 1 user story and its acceptance criteria. If a test case does not meet the expected result, the issue must be registered as a bug in the project management tool and linked to the corresponding user story. This ensures traceability between user needs, functional validation, and bug fixing.
+
+---
+
+## 3. Software Quality
+
+### 3.1 Naming Standards
+
+#### Proposed Convention
+For MedEats, a naming convention aligned with the best practices of each technology stack is adopted:
+
+**Frontend (React Native + TypeScript)**
+- components: `PascalCase`
+- hooks and functions: `camelCase`
+- utility files: `camelCase` or descriptive names
+- screens: `PascalCase`
+- constants: `UPPER_SNAKE_CASE`
+
+**Backend (Django + Python)**
+- files and modules: `snake_case`
+- functions and variables: `snake_case`
+- classes: `PascalCase`
+- Django models: `PascalCase`
+- REST endpoints: descriptive and resource-oriented names
+
+#### Justification
+This convention improves readability, maintainability, and collaborative work. It also aligns with common practices in TypeScript/React Native and Python/Django, reducing ambiguity in a full-stack project with two separate codebases.
+
+---
+
+### 3.2 Static Code Analysis
+
+#### Proposed Tools
+
+**Frontend**
+- ESLint for style consistency and error detection.
+- TypeScript for static type validation.
+
+**Backend**
+- Ruff or Flake8 for linting.
+- Black for automatic Python code formatting.
+
+#### Justification
+On the frontend, ESLint helps detect common errors, style inconsistencies, and bad practices before running the app. On the backend, Ruff or Flake8 help maintain a clean codebase, while Black ensures automatic and consistent formatting. These tools reduce technical debt from Sprint 1 and improve collaboration between frontend and backend development.
+
+---
+
+### 3.3 Branching Strategy
+
+#### Proposed Strategy
+The project adopts **GitHub Flow**:
+
+- `main` contains the stable version.
+- each new feature or fix is developed in an independent branch;
+- changes are integrated through pull requests;
+- before merging, code review and automatic checks should be completed.
+
+#### Justification
+GitHub Flow is a simple and effective strategy for small teams and academic projects with sprint-based deliveries. It supports frequent integration without unnecessary complexity.
+
+---
+
+### 3.4 Continuous Integration
+As a software quality improvement, it is recommended to configure a continuous integration pipeline in GitHub Actions to automatically run linting and basic validations for both frontend and backend before accepting changes into `main`. This would help block merges when checks fail and strengthen the quality of the MVP from early stages.
+
+---
+
+## 4. MVP V1 Development – Sprint 1
+
+### Functional Compliance
+The MedEats MVP V1, in its current state, mainly fulfills the functionalities of the Home module. In particular, it includes:
+
+- an interactive map centered on Medellín;
+- mock restaurants with markers;
+- search by name and category;
+- GPS permission and usage;
+- recentering on the user’s location;
+- a popup with basic restaurant information.
+
+These features align directly with the functional requirements defined in Deliverable 1, especially those related to map display, restaurant search, and basic restaurant information.
+
+It is also important to clarify that the **Feed**, **Create**, **Profile**, and **Restaurant Detail** modules are still pending, so the real scope of Sprint 1 is focused on a first functional validation of restaurant discovery from the Home screen.
+
+### Technical Development Management
+The repository is clearly divided into frontend mobile and backend components:
+
+- `med-eats-mobile/` for the React Native + Expo application;
+- `med-eats-backend/` for the Django REST API;
+- PostgreSQL as the persistence layer.
+
+This structure provides a solid technical foundation for a client-server mobile application with future scalability. The repository also reflects version control usage and project organization through its folder structure and commit history.
+
+---
