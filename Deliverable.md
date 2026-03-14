@@ -642,66 +642,62 @@ Implement a recommendation system based on the user preferences.
 ### 1.1 Business Description
 
 #### Business Description
-MedEats is a mobile application focused on helping users discover restaurants in Medellín. Its main purpose is to centralize restaurant search, map visualization, and social interaction around food experiences in a single platform. The project was created because users currently need to switch between multiple platforms such as Google Maps, Instagram, TikTok, and personal recommendations in order to decide where to eat, which causes information to be scattered, unstructured, and difficult to compare.
+MedEats is a mobile application created to help users discover restaurants in Medellín through an interactive map combined with social food interaction. The project addresses a current problem in the city: restaurant information is fragmented across platforms such as Google Maps, Instagram, TikTok, and personal recommendations, which makes it difficult for users to compare options and make informed decisions. MedEats proposes a single platform that centralizes restaurant discovery, map-based exploration, and food-related social experiences.
 
 #### Mission
 To help residents and tourists in Medellín discover restaurants and food experiences through an intuitive mobile application that combines geolocation, intelligent search, and social interaction.
 
 #### Vision
-To become the leading platform in Medellín for discovering, exploring, and sharing food experiences by integrating reliable information, real-time location, and community-driven recommendations.
+To become the leading platform in Medellín for discovering, exploring, and sharing gastronomic experiences by integrating reliable restaurant information, location-based exploration, and community-driven recommendations.
 
 ---
 
 ### 1.2 Market Analysis
 
 #### Market Research
-The preliminary market analysis is based on the problem identified in Deliverable 1: restaurant-related information is currently fragmented across different platforms, each solving only part of the problem. Google Maps provides location and basic reviews, while Instagram and TikTok are more focused on visual and social content. However, none of these platforms properly centralize geographic restaurant exploration together with the social food experience in Medellín.
+The opportunity for MedEats comes from the fact that restaurant-related information is currently fragmented. Users in Medellín rely on Google Maps for location and basic reviews, while Instagram and TikTok are commonly used for photos, videos, and informal recommendations. However, none of these platforms fully integrates structured restaurant discovery, map-based exploration, and a dedicated social food experience in a single solution.
 
-From this perspective, MedEats can differentiate itself through three key elements:
-
-1. An interactive map focused on Medellín.  
-2. Restaurant search by name or food category.  
-3. A social food layer for sharing reviews, photos, and experiences.
+From this perspective, MedEats differentiates itself through three main elements:
+- an interactive map focused on Medellín;
+- restaurant search by name or food category;
+- a social layer for sharing reviews, photos, videos, and experiences.
 
 #### Market Segmentation
-The target market can be divided into the following segments:
+The target market for MedEats can be divided into three main segments:
 
 **1. Medellín residents**  
-People who want to discover new restaurants, compare nearby options, and explore different food categories.
+Users who want to discover new restaurants, compare nearby options, and explore different food categories in the city.
 
 **2. Tourists and visitors**  
-Users who do not know the city well and need a visual, fast, and reliable way to find places to eat.
+People who are not familiar with Medellín and need a visual, fast, and reliable way to find places to eat.
 
-**3. Foodies and food content creators**  
+**3. Food enthusiasts and content creators**  
 Users interested not only in finding restaurants, but also in sharing opinions, photos, videos, and recommendations with others.
 
 #### Target Customers
-The primary target customer for MedEats is a mobile user with basic knowledge of apps and social media who wants to find restaurants in a more efficient and visual way. Their main needs are:
-
-- discovering nearby or relevant restaurants;
-- filtering or searching by type of food;
-- viewing basic information before making a decision;
-- relying on other users’ experiences;
-- reducing the time spent searching across multiple platforms.
+The primary target customer for MedEats is a smartphone user with basic experience using mobile apps and social media who wants a faster, more visual, and more efficient way to discover restaurants. Their key needs include:
+- finding restaurants on a map;
+- searching or filtering by name or food type;
+- viewing relevant restaurant information before visiting;
+- discovering options through other users’ experiences;
+- reducing the time spent switching between multiple platforms.
 
 ---
 
 ### 1.3 Product or Service
 
 #### Product / Service Description
-MedEats is a mobile application developed with **React Native + Expo** for the frontend and **Django + Django REST Framework + PostgreSQL** for the backend. Its architecture includes a mobile app connected to a REST API and map/geolocation services.
+MedEats is a mobile application that combines restaurant discovery and social interaction. The project is being developed with **React Native + Expo** for the mobile frontend and **Django + Django REST Framework + PostgreSQL** for the backend. Its architecture includes a mobile app connected to a REST API, a database system, map/geolocation services, and future AI-based search capabilities.
 
-For the general product scope, Deliverable 1 defines functionalities such as:
-
+At the general product level, MedEats is designed to support functionalities such as:
 - displaying restaurants on an interactive map;
 - searching restaurants by name;
 - searching by category or type of food;
 - viewing restaurant details;
-- sharing reviews and content;
+- sharing reviews and multimedia content;
 - following other users and interacting socially.
 
-However, for **Sprint 1**, the MVP V1 is focused on the **Home** module, which currently includes:
-
+At the current Sprint 1 MVP stage, the strongest implemented progress is concentrated on the **Home** module, which currently includes:
 - a map centered on Medellín;
 - mock restaurants displayed on the map;
 - map markers;
@@ -712,17 +708,21 @@ However, for **Sprint 1**, the MVP V1 is focused on the **Home** module, which c
 - a popup showing image, rating, category, and access to details.
 
 #### Value Proposition
-The value proposition of MedEats is to **bring together geographic restaurant exploration and social food interaction in a single mobile application**, reducing information fragmentation and improving user decision-making. Its main differentiators compared to general-purpose platforms are:
-
+The main value proposition of MedEats is that it centralizes restaurant discovery and gastronomic social interaction in a single mobile application. Instead of forcing users to combine multiple platforms, MedEats offers:
 - a local focus on Medellín;
-- a visual mobile experience based on maps;
+- visual exploration through an interactive map;
+- structured restaurant information;
 - restaurant-oriented search;
-- future scalability toward personalized and social recommendations.
+- community-driven food recommendations;
+- future scalability through AI-based search and social engagement features.
+
+This differentiates MedEats from general-purpose alternatives such as Google Maps, Instagram, and similar review or discovery platforms.
 
 ---
+
 ## 2. Manual Functional Testing – Sprint 1
 
-According to the real Sprint 1 planning in the project backlog, the user stories for this sprint are **US05 to US11**.
+According to the real Sprint 1 planning in the project backlog, the user stories for this sprint are **US05 through US11**.
 
 ### US05 – Display Restaurants on Map
 **Description:**  
@@ -732,25 +732,25 @@ As a user I want to see restaurants displayed on a map so I can discover food pl
 FR05, FR09
 
 **Acceptance Criteria**
-- Map loads correctly on the home screen.
-- Restaurant markers are visible.
-- Map interaction does not block the UI.
+- **AC-05.1** Given that the user opens the Home screen, when the application loads successfully, then the map of Medellín must be displayed.
+- **AC-05.2** Given that restaurant data is available, when the map is rendered, then restaurant markers must be visible.
+- **AC-05.3** Given that the map is displayed, when the user pans or zooms, then the interface must remain responsive without blocking the UI.
 
 **Manual Test Cases**
 
 **TC-US05-01 – Verify map loading**  
-- **Precondition:** The application is installed and opened.
-- **Steps:** Open the Home screen.
+- **Precondition:** The application is installed and opened.  
+- **Steps:** Open the Home screen.  
 - **Expected Result:** The map is displayed correctly.
 
 **TC-US05-02 – Verify restaurant markers**  
-- **Precondition:** Home screen is loaded.
-- **Steps:** Observe the map.
+- **Precondition:** Home screen is loaded.  
+- **Steps:** Observe the map.  
 - **Expected Result:** Restaurant markers are visible on the map.
 
 **TC-US05-03 – Verify map interaction**  
-- **Precondition:** Map is displayed.
-- **Steps:** Pan and zoom the map.
+- **Precondition:** Map is displayed.  
+- **Steps:** Pan and zoom the map.  
 - **Expected Result:** The map responds correctly and the UI does not freeze.
 
 ---
@@ -763,24 +763,25 @@ As a user I want to search restaurants by name so I can find specific places eas
 FR06
 
 **Acceptance Criteria**
-- Search returns matching restaurants.
-- Results update in real time.
+- **AC-06.1** Given that the user is on the Home screen, when they type the name of an existing restaurant, then matching restaurants must be returned.
+- **AC-06.2** Given that the user is entering text in the search bar, when the input changes, then results must update in real time.
+- **AC-06.3** Given that no restaurant matches the search term, when the user completes the query, then no results must be shown and the app must not crash.
 
 **Manual Test Cases**
 
 **TC-US06-01 – Search by exact restaurant name**  
-- **Precondition:** Home screen is loaded.
-- **Steps:** Type the exact name of an existing restaurant.
+- **Precondition:** Home screen is loaded.  
+- **Steps:** Type the exact name of an existing restaurant.  
 - **Expected Result:** Matching restaurant is displayed.
 
 **TC-US06-02 – Search updates dynamically**  
-- **Precondition:** Search bar is visible.
-- **Steps:** Type a restaurant name progressively.
+- **Precondition:** Search bar is visible.  
+- **Steps:** Type a restaurant name progressively.  
 - **Expected Result:** Results update in real time as the user types.
 
 **TC-US06-03 – Search with no matches**  
-- **Precondition:** Home screen is loaded.
-- **Steps:** Type a non-existing restaurant name.
+- **Precondition:** Home screen is loaded.  
+- **Steps:** Type a non-existing restaurant name.  
 - **Expected Result:** No matching restaurants are shown and the app does not crash.
 
 ---
@@ -793,19 +794,20 @@ As a user I want to search restaurants by food category using AI so I receive sm
 FR07
 
 **Acceptance Criteria**
-- Food category searches return relevant restaurants.
-- Results improve the discovery experience.
+- **AC-07.1** Given that the category-based search feature is available, when the user enters a food category, then relevant restaurants must be returned.
+- **AC-07.2** Given that the category search has been executed, when results are displayed, then the returned options must be related to the requested category.
+- **AC-07.3** Given that the user uses a food-related query, when the system processes it, then the discovery experience should improve through more relevant matches.
 
 **Manual Test Cases**
 
 **TC-US07-01 – Search by food category**  
-- **Precondition:** Search feature is available.
-- **Steps:** Enter a food category such as sushi, burgers, or coffee.
+- **Precondition:** Search feature is available.  
+- **Steps:** Enter a food category such as sushi, burgers, or coffee.  
 - **Expected Result:** Relevant restaurants are displayed.
 
 **TC-US07-02 – Verify relevance of results**  
-- **Precondition:** Category search is executed.
-- **Steps:** Review the returned restaurants.
+- **Precondition:** Category search is executed.  
+- **Steps:** Review the returned restaurants.  
 - **Expected Result:** The returned options are related to the requested category.
 
 ---
@@ -818,19 +820,19 @@ As a user I want to see restaurant details when selecting a marker so I can lear
 FR08
 
 **Acceptance Criteria**
-- Selecting a marker opens restaurant details.
-- Correct restaurant information is displayed.
+- **AC-08.1** Given that restaurant markers are visible on the map, when the user selects one marker, then the restaurant details must open.
+- **AC-08.2** Given that the details view is opened, when the user reads the information, then the displayed content must correspond to the selected restaurant.
 
 **Manual Test Cases**
 
 **TC-US08-01 – Open details from marker**  
-- **Precondition:** Map with restaurant markers is displayed.
-- **Steps:** Tap a restaurant marker.
+- **Precondition:** Map with restaurant markers is displayed.  
+- **Steps:** Tap a restaurant marker.  
 - **Expected Result:** Restaurant details are opened.
 
 **TC-US08-02 – Verify correct restaurant information**  
-- **Precondition:** Restaurant details are displayed.
-- **Steps:** Compare selected marker with displayed information.
+- **Precondition:** Restaurant details are displayed.  
+- **Steps:** Compare selected marker with displayed information.  
 - **Expected Result:** The displayed information matches the selected restaurant.
 
 ---
@@ -843,24 +845,24 @@ As a user I want to filter restaurants by category, rating, or distance so I can
 FR10
 
 **Acceptance Criteria**
-- Filters correctly update displayed restaurants.
-- Filters can be combined.
+- **AC-09.1** Given that restaurants are displayed, when the user applies a category, rating, or distance filter, then the visible results must update accordingly.
+- **AC-09.2** Given that more than one filter is available, when the user combines filters, then results must reflect all selected criteria.
 
 **Manual Test Cases**
 
 **TC-US09-01 – Filter by category**  
-- **Precondition:** Restaurant list or markers are visible.
-- **Steps:** Apply a category filter.
+- **Precondition:** Restaurant list or markers are visible.  
+- **Steps:** Apply a category filter.  
 - **Expected Result:** Only restaurants matching the category are displayed.
 
 **TC-US09-02 – Filter by rating**  
-- **Precondition:** Filter controls are available.
-- **Steps:** Apply a rating filter.
+- **Precondition:** Filter controls are available.  
+- **Steps:** Apply a rating filter.  
 - **Expected Result:** Only restaurants matching the selected rating criteria are displayed.
 
 **TC-US09-03 – Combine filters**  
-- **Precondition:** Multiple filter options are available.
-- **Steps:** Apply category and rating filters together.
+- **Precondition:** Multiple filter options are available.  
+- **Steps:** Apply category and rating filters together.  
 - **Expected Result:** Results are updated correctly using both filters.
 
 ---
@@ -873,19 +875,19 @@ As a user I want to see posts from followed users so I can discover restaurant r
 FR11
 
 **Acceptance Criteria**
-- Feed displays posts from followed users.
-- Feed loads correctly without errors.
+- **AC-10.1** Given that the user has access to the feed, when the Feed screen is opened, then posts must be displayed without errors.
+- **AC-10.2** Given that the feed contains content from followed users, when the feed is loaded, then the displayed posts must correspond to those users.
 
 **Manual Test Cases**
 
 **TC-US10-01 – Load social feed**  
-- **Precondition:** User is authenticated and has access to feed.
-- **Steps:** Open the Feed screen.
+- **Precondition:** User is authenticated and has access to feed.  
+- **Steps:** Open the Feed screen.  
 - **Expected Result:** Posts are displayed without errors.
 
 **TC-US10-02 – Verify content origin**  
-- **Precondition:** Feed is loaded.
-- **Steps:** Review displayed posts.
+- **Precondition:** Feed is loaded.  
+- **Steps:** Review displayed posts.  
 - **Expected Result:** Posts correspond to followed users.
 
 ---
@@ -898,29 +900,40 @@ As a user I want to create posts with images, videos, ratings, and comments so I
 FR12
 
 **Acceptance Criteria**
-- User can create and publish a post.
-- Post appears in the social feed after publishing.
+- **AC-11.1** Given that the user is authenticated, when they create a post with valid content and publish it, then the post must be created successfully.
+- **AC-11.2** Given that a post has been published, when the feed is refreshed or opened, then the new post must appear in the social feed.
 
 **Manual Test Cases**
 
 **TC-US11-01 – Create a new post**  
-- **Precondition:** User is authenticated.
-- **Steps:** Open post creation screen, add content, and publish.
+- **Precondition:** User is authenticated.  
+- **Steps:** Open post creation screen, add content, and publish.  
 - **Expected Result:** The post is created successfully.
 
 **TC-US11-02 – Verify published post in feed**  
-- **Precondition:** A new post has been published.
-- **Steps:** Open the social feed.
+- **Precondition:** A new post has been published.  
+- **Steps:** Open the social feed.  
 - **Expected Result:** The newly created post appears in the feed.
-
 
 ---
 
 ### Test Execution and Bug Reporting
-Manual functional tests were executed on the implemented MVP V1 functionalities of the Home module. The tests focused on map loading, marker visualization, search by name/category, restaurant popup display, and geolocation usage. Evidence should be attached through screenshots, recordings, or issue links in the project management tool.
+Manual functional tests were mainly executed on the currently implemented MVP V1 functionalities of the **Home** module. The main validation focus was on map loading, marker visualization, search by name or category, restaurant popup display, and geolocation usage.
 
-### Traceability Between User Stories, Test Cases, and Bugs
-Each test case is directly associated with a Sprint 1 user story and its acceptance criteria. If a test case does not meet the expected result, the issue must be registered as a bug in the project management tool and linked to the corresponding user story. This ensures traceability between user needs, functional validation, and bug fixing.
+Each functional test case should be linked to its corresponding user story and acceptance criteria in the project management tool. Execution evidence should include screenshots, recordings, or links to the test records.
+
+<!-- Add screenshots or short screen recordings here for each executed test case. -->
+<!-- Example: TC-US05-01 evidence, TC-US06-01 evidence, TC-US08-01 evidence, etc. -->
+<!-- Remember to upload evidence for the most representative tests of the Home module. -->
+
+If an issue is found during execution, it should be documented as a bug and associated with the corresponding user story and test case. This helps maintain traceability between what was planned, what was tested, and what needs to be fixed.
+
+<!-- Add links or screenshots of reported bugs here. -->
+<!-- Example: bug linked to TC-US08-01 if the restaurant details do not open correctly. -->
+<!-- If no bugs were found, you can write: "No bugs were reported during the execution of the selected test cases." -->
+
+### HU–TC–Bug Traceability
+The test design for MedEats Sprint 1 is based on the actual backlog, so each test case is tied to a real user story and related functional requirements. This keeps the validation process organized and makes it easier to connect user needs, test execution, and bug tracking.
 
 ---
 
@@ -928,69 +941,62 @@ Each test case is directly associated with a Sprint 1 user story and its accepta
 
 ### 3.1 Naming Standards
 
-#### Proposed Convention
-For MedEats, a naming convention aligned with the best practices of each technology stack is adopted:
+#### Naming Convention
+MedEats adopts naming conventions aligned with the community standards of each technology stack.
 
-**Frontend (React Native + TypeScript)**
-- components: `PascalCase`
-- hooks and functions: `camelCase`
-- utility files: `camelCase` or descriptive names
-- screens: `PascalCase`
-- constants: `UPPER_SNAKE_CASE`
+**Frontend (React Native / Expo / TypeScript)**
+- Components: `PascalCase`
+- Screens: `PascalCase`
+- Hooks and functions: `camelCase`
+- Variables: `camelCase`
+- Constants: `UPPER_SNAKE_CASE`
+- Utility files and route-related files: descriptive names
 
-**Backend (Django + Python)**
-- files and modules: `snake_case`
-- functions and variables: `snake_case`
-- classes: `PascalCase`
-- Django models: `PascalCase`
-- REST endpoints: descriptive and resource-oriented names
+**Backend (Python / Django)**
+- Files and modules: `snake_case`
+- Functions and variables: `snake_case`
+- Classes and models: `PascalCase`
+- API resources and endpoints: descriptive resource-oriented names
 
 #### Justification
-This convention improves readability, maintainability, and collaborative work. It also aligns with common practices in TypeScript/React Native and Python/Django, reducing ambiguity in a full-stack project with two separate codebases.
-
----
+Using consistent naming conventions improves readability, maintainability, and collaboration across the team. It is especially important in MedEats because the project includes both a mobile frontend and a backend service, so consistency reduces ambiguity and makes the repository easier to navigate.
 
 ### 3.2 Static Code Analysis
 
 #### Proposed Tools
-
-**Frontend**
-- ESLint for style consistency and error detection.
-- TypeScript for static type validation.
-
-**Backend**
-- Ruff or Flake8 for linting.
-- Black for automatic Python code formatting.
+- **ESLint** for frontend static analysis and style validation.
+- **TypeScript** for static type validation in the mobile application.
+- **Black** for automatic Python code formatting in the backend.
+- **Ruff** or **Flake8** for backend linting and error detection.
 
 #### Justification
-On the frontend, ESLint helps detect common errors, style inconsistencies, and bad practices before running the app. On the backend, Ruff or Flake8 help maintain a clean codebase, while Black ensures automatic and consistent formatting. These tools reduce technical debt from Sprint 1 and improve collaboration between frontend and backend development.
-
----
+ESLint helps the frontend detect code issues early and maintain consistency. TypeScript improves reliability through static typing. Black provides automatic formatting for Python, while Ruff or Flake8 help detect backend issues and maintain clean code. Together, these tools reduce technical debt and improve team productivity.
 
 ### 3.3 Branching Strategy
 
-#### Proposed Strategy
-The project adopts **GitHub Flow**:
-
-- `main` contains the stable version.
-- each new feature or fix is developed in an independent branch;
-- changes are integrated through pull requests;
-- before merging, code review and automatic checks should be completed.
+#### Strategy Used
+MedEats documents the use of **GitHub Flow** as its branching strategy:
+- `main` contains the stable version of the project;
+- new features and fixes are developed in separate branches;
+- changes are integrated using pull requests;
+- code review and validation checks should be completed before merging.
 
 #### Justification
-GitHub Flow is a simple and effective strategy for small teams and academic projects with sprint-based deliveries. It supports frequent integration without unnecessary complexity.
-
----
+GitHub Flow is simple, effective, and appropriate for an academic project developed in sprints. It supports incremental delivery and makes progress easier to track during Sprint 1.
 
 ### 3.4 Continuous Integration
-As a software quality improvement, it is recommended to configure a continuous integration pipeline in GitHub Actions to automatically run linting and basic validations for both frontend and backend before accepting changes into `main`. This would help block merges when checks fail and strengthen the quality of the MVP from early stages.
+
+#### CI Recommendation
+As an additional software quality practice, MedEats should include a continuous integration pipeline using GitHub Actions to automatically run linting and validation for both frontend and backend before merging changes into `main`.
+
+#### Justification
+Having a CI pipeline helps validate changes before merging, improves repository reliability, and strengthens the quality of the MVP from early development stages.
 
 ---
 
 ## 4. MVP V1 Development – Sprint 1
 
-### Functional Compliance
-
+### Functional Scope
 The Sprint 1 backlog includes the following user stories:
 - US05 – Display Restaurants on Map
 - US06 – Search Restaurants by Name
@@ -1000,15 +1006,30 @@ The Sprint 1 backlog includes the following user stories:
 - US10 – View Social Feed
 - US11 – Create Social Post
 
-These user stories represent the functional scope planned for Sprint 1 and are directly linked to functional requirements FR05 to FR12.
+These user stories represent the planned functional scope for Sprint 1 and are directly linked to functional requirements **FR05 through FR12**.
+
+### Current MVP Status in Repository
+The current repository shows that the strongest visible progress for the MVP is concentrated on the **Home** screen. At this stage, the implemented functionality is mainly focused on:
+- interactive map centered on Medellín;
+- restaurant markers;
+- mock restaurant data displayed on the map;
+- search by name and category;
+- GPS location support;
+- recenter map functionality;
+- marker popup behavior with restaurant information.
+
+Because of that, the most accurate way to present Sprint 1 is:
+- the **planned Sprint 1 backlog** covers **US05–US11**;
+- the **currently evidenced implemented functionality** is mainly concentrated on the **Home module**.
+
+This keeps the document aligned with the real backlog while also being careful not to overstate features that may still be in progress.
 
 ### Technical Development Management
-The repository is clearly divided into frontend mobile and backend components:
-
+The repository is structured around a client-server mobile architecture, including:
 - `med-eats-mobile/` for the React Native + Expo application;
 - `med-eats-backend/` for the Django REST API;
 - PostgreSQL as the persistence layer.
 
-This structure provides a solid technical foundation for a client-server mobile application with future scalability. The repository also reflects version control usage and project organization through its folder structure and commit history.
+This structure provides a solid technical foundation for a scalable mobile application and shows that repository organization, version control, and system modularity are part of the development process.
 
 ---
