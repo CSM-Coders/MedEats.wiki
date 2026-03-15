@@ -635,9 +635,9 @@ Implement a recommendation system based on the user preferences.
 
 ---
 
-# Sprint 1 – Master Document Adapted for **MedEats**
+# Sprint 1 
 
-## 1. Business Case – First Version
+## 1. Business Case
 
 ### 1.1 Business Description
 
@@ -722,7 +722,7 @@ This differentiates MedEats from general-purpose alternatives such as Google Map
 
 ## 2. Manual Functional Testing – Sprint 1
 
-According to the real Sprint 1 planning in the project backlog, the user stories for this sprint are **US05 through US11**.
+The user stories for this sprint are **US05 through US11**.
 
 ### US05 – Display Restaurants on Map
 **Description:**  
@@ -982,11 +982,11 @@ MedEats documents the use of **GitHub Flow** as its branching strategy:
 - code review and validation checks should be completed before merging.
 
 #### Justification
-GitHub Flow is simple, effective, and appropriate for an academic project developed in sprints. It supports incremental delivery and makes progress easier to track during Sprint 1.
+GitHub Flow is simple, effective, and appropriate for an academic project developed in sprints. It supports incremental delivery and makes progress easier to track during each sprint.
 
 ### 3.4 Continuous Integration
 
-#### CI Recommendation
+#### CI Recommendation MODIFICARR
 As an additional software quality practice, MedEats should include a continuous integration pipeline using GitHub Actions to automatically run linting and validation for both frontend and backend before merging changes into `main`.
 
 #### Justification
@@ -996,7 +996,7 @@ Having a CI pipeline helps validate changes before merging, improves repository 
 
 ## 4. MVP V1 Development – Sprint 1
 
-### Functional Scope
+### Functional Scope MODIFICARR
 The Sprint 1 backlog includes the following user stories:
 - US05 – Display Restaurants on Map
 - US06 – Search Restaurants by Name
