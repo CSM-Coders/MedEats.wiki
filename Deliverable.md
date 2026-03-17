@@ -967,10 +967,10 @@ Using consistent naming conventions improves readability, maintainability, and c
 - **ESLint** for frontend static analysis and style validation.
 - **TypeScript** for static type validation in the mobile application.
 - **Black** for automatic Python code formatting in the backend.
-- **Ruff** or **Flake8** for backend linting and error detection.
+- **Ruff** for backend linting and error detection.
 
 #### Justification
-ESLint helps the frontend detect code issues early and maintain consistency. TypeScript improves reliability through static typing. Black provides automatic formatting for Python, while Ruff or Flake8 help detect backend issues and maintain clean code. Together, these tools reduce technical debt and improve team productivity.
+ESLint helps the frontend detect code issues early and maintain consistency. TypeScript improves reliability through static typing. Black provides automatic formatting for Python, while Ruff or help detect backend issues and maintain clean code. Together, these tools reduce technical debt and improve team productivity.
 
 ### 3.3 Branching Strategy
 
@@ -986,8 +986,11 @@ GitHub Flow is simple, effective, and appropriate for an academic project develo
 
 ### 3.4 Continuous Integration
 
-#### CI Recommendation MODIFICARR
-As an additional software quality practice, MedEats should include a continuous integration pipeline using GitHub Actions to automatically run linting and validation for both frontend and backend before merging changes into `main`.
+#### CI 
+MedEats uses GitHub Actions to implement Continuous Integration.
+The CI pipeline automatically runs when code is pushed or when pull requests are created.
+The pipeline executes frontend linting with ESLint and TypeScript validation, and backend checks using Black, Ruff, and Django system validation.
+This ensures code quality and prevents integration of code that does not meet project standards.
 
 #### Justification
 Having a CI pipeline helps validate changes before merging, improves repository reliability, and strengthens the quality of the MVP from early development stages.
