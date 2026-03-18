@@ -999,7 +999,7 @@ Having a CI pipeline helps validate changes before merging, improves repository 
 
 ## 4. MVP V1 Development – Sprint 1
 
-### Functional Scope MODIFICARR
+### Functional Scope
 The Sprint 1 backlog includes the following user stories:
 - US05 – Display Restaurants on Map
 - US06 – Search Restaurants by Name
@@ -1018,14 +1018,12 @@ The current repository shows that the strongest visible progress for the MVP is 
 - mock restaurant data displayed on the map;
 - search by name and category;
 - GPS location support;
-- recenter map functionality;
 - marker popup behavior with restaurant information.
 
 Because of that, the most accurate way to present Sprint 1 is:
 - the **planned Sprint 1 backlog** covers **US05–US11**;
 - the **currently evidenced implemented functionality** is mainly concentrated on the **Home module**.
 
-This keeps the document aligned with the real backlog while also being careful not to overstate features that may still be in progress.
 
 ### Technical Development Management
 The repository is structured around a client-server mobile architecture, including:
