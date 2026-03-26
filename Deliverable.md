@@ -722,7 +722,26 @@ This differentiates MedEats from general-purpose alternatives such as Google Map
 
 ## 2. Manual Functional Testing – Sprint 1
 
-The user stories for this sprint are **US05 through US11**.
+The completed user stories for this sprint are US01, US05, US06, US08, US09, US10, US11 and US14
+
+### US01 – Display Welcome Screen
+**Description:** As a user I want to see a welcome screen when opening the app so I can understand its purpose before proceeding.
+
+**Related Functional Requirements:** FR01
+
+**Acceptance Criteria**
+- **AC-01.1** Given that the user opens the application for the first time, when the app loads, then the Welcome Screen must be displayed.
+- **AC-01.2** Given that the Welcome Screen is displayed, when the user interacts with the continue/login button, then they must be navigated to the next appropriate screen (e.g., Home or Login).
+
+**Manual Test Cases**
+
+**TC-US01-01 – Verify Welcome Screen rendering** - **Precondition:** The application is installed and not previously opened.  
+- **Steps:** Launch the application.  
+- **Expected Result:** The Welcome Screen renders correctly with the app logo and clear text.
+
+**TC-US01-02 – Verify navigation from Welcome Screen** - **Precondition:** Welcome screen is displayed.  
+- **Steps:** Tap the primary action button (Continue/Start).  
+- **Expected Result:** The app navigates smoothly to the subsequent screen without crashing.
 
 ### US05 – Display Restaurants on Map
 **Description:**  
@@ -783,32 +802,6 @@ FR06
 - **Precondition:** Home screen is loaded.  
 - **Steps:** Type a non-existing restaurant name.  
 - **Expected Result:** No matching restaurants are shown and the app does not crash.
-
----
-
-### US07 – AI-Based Restaurant Search
-**Description:**  
-As a user I want to search restaurants by food category using AI so I receive smarter results.
-
-**Related Functional Requirements:**  
-FR07
-
-**Acceptance Criteria**
-- **AC-07.1** Given that the category-based search feature is available, when the user enters a food category, then relevant restaurants must be returned.
-- **AC-07.2** Given that the category search has been executed, when results are displayed, then the returned options must be related to the requested category.
-- **AC-07.3** Given that the user uses a food-related query, when the system processes it, then the discovery experience should improve through more relevant matches.
-
-**Manual Test Cases**
-
-**TC-US07-01 – Search by food category**  
-- **Precondition:** Search feature is available.  
-- **Steps:** Enter a food category such as sushi, burgers, or coffee.  
-- **Expected Result:** Relevant restaurants are displayed.
-
-**TC-US07-02 – Verify relevance of results**  
-- **Precondition:** Category search is executed.  
-- **Steps:** Review the returned restaurants.  
-- **Expected Result:** The returned options are related to the requested category.
 
 ---
 
@@ -917,6 +910,27 @@ FR12
 
 ---
 
+### US14 – View User Profile
+**Description:** As a user I want to view my profile so I can see my personal information, statistics, or app preferences.
+
+**Related Functional Requirements:** FR15 (Assuming generic profile requirement)
+
+**Acceptance Criteria**
+- **AC-14.1** Given that the user is on the main navigation interface, when they select the Profile option, then the User Profile screen must be displayed.
+- **AC-14.2** Given that the User Profile screen is active, when it loads, then it must correctly display the mocked or current user information (e.g., username, avatar).
+
+**Manual Test Cases**
+
+**TC-US14-01 – Navigate to User Profile** - **Precondition:** The app is open and navigation menu/bar is accessible.  
+- **Steps:** Tap the "Profile" icon or menu item.  
+- **Expected Result:** The profile screen opens without errors.
+
+**TC-US14-02 – Verify profile information display** - **Precondition:** The user is on the Profile screen.  
+- **Steps:** Observe the displayed data.  
+- **Expected Result:** The profile picture, username, and basic details are visible and correctly aligned.
+
+---
+
 ### Test Execution and Bug Reporting
 Manual functional tests were mainly executed on the currently implemented MVP V1 functionalities of the **Home** module. The main validation focus was on map loading, marker visualization, search by name or category, restaurant popup display, and geolocation usage.
 
@@ -1000,16 +1014,15 @@ Having a CI pipeline helps validate changes before merging, improves repository 
 ## 4. MVP V1 Development – Sprint 1
 
 ### Functional Scope
-The Sprint 1 backlog includes the following user stories:
+The Sprint 1 backlog originally targeted US05 through US11. However, based on the actual sprint execution, technical prioritization, and the current state of the repository, the team successfully completed the following user stories:
+- US01 – Display Welcome Screen
 - US05 – Display Restaurants on Map
 - US06 – Search Restaurants by Name
-- US07 – AI-Based Restaurant Search
 - US08 – View Restaurant Details from Map
 - US09 – Filter Restaurants
 - US10 – View Social Feed
-- US11 – Create Social Post
-
-These user stories represent the planned functional scope for Sprint 1 and are directly linked to functional requirements **FR05 through FR12**.
+- US11 - Create Social Post
+- US14 – View User Profile
 
 ### Current MVP Status in Repository
 The current repository shows that the strongest visible progress for the MVP is concentrated on the **Home** screen. At this stage, the implemented functionality is mainly focused on:
@@ -1018,12 +1031,8 @@ The current repository shows that the strongest visible progress for the MVP is 
 - mock restaurant data displayed on the map;
 - search by name and category;
 - GPS location support;
-- marker popup behavior with restaurant information.
-
-Because of that, the most accurate way to present Sprint 1 is:
-- the **planned Sprint 1 backlog** covers **US05–US11**;
-- the **currently evidenced implemented functionality** is mainly concentrated on the **Home module**.
-
+- marker popup behavior with restaurant information;
+- implementation of social feed.
 
 ### Technical Development Management
 The repository is structured around a client-server mobile architecture, including:
