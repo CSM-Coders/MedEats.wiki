@@ -807,6 +807,8 @@ FR06
 - **Steps:** Type a non-existing restaurant name.  
 - **Expected Result:** No matching restaurants are shown and the app does not crash.
 
+<img src="https://github.com/user-attachments/assets/2d737418-4862-4a91-9285-e0808a017503" width="300"> <img src="https://github.com/user-attachments/assets/49c0ae4f-1823-4f1a-a5e1-75a0352ab184" width="300">
+
 ---
 
 ### US08 – View Restaurant Details from Map
