@@ -744,7 +744,7 @@ The completed user stories for this sprint are US01, US05, US06, US08, US09, US1
 - **Expected Result:** The app navigates smoothly to the subsequent screen without crashing.
 
 ![AC8560B6-83AB-43D7-9847-2B7BB4AA095C_1_101_o](https://github.com/user-attachments/assets/135f432e-a36b-47e7-83db-a8d484da11d2)
-![AC8560B6-83AB-43D7-9847-2B7BB4AA095C_1_101_o](https://github.com/user-attachments/assets/135f432e-a36b-47e7-83db-a8d484da11d2)
+<img src="https://github.com/user-attachments/assets/135f432e-a36b-47e7-83db-a8d484da11d2" width="300">
 
 
 ### US05 – Display Restaurants on Map
