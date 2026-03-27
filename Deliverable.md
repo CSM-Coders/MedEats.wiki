@@ -834,6 +834,8 @@ FR08
 - **Steps:** Compare selected marker with displayed information.  
 - **Expected Result:** The displayed information matches the selected restaurant.
 
+<img src="https://github.com/user-attachments/assets/c5b501bb-6c96-4899-8efd-1c885e1d06f1" width="300">
+
 ---
 
 ### US09 – Filter Restaurants
@@ -864,6 +866,8 @@ FR10
 - **Steps:** Apply category and rating filters together.  
 - **Expected Result:** Results are updated correctly using both filters.
 
+<img src="https://github.com/user-attachments/assets/6e82fa0b-734f-48c2-9610-c6485d8cf279" width="300"> <img src="https://github.com/user-attachments/assets/4066d939-e088-46dc-8c40-d9d4b48a0e68" width="300">
+
 ---
 
 ### US10 – View Social Feed
@@ -888,6 +892,9 @@ FR11
 - **Precondition:** Feed is loaded.  
 - **Steps:** Review displayed posts.  
 - **Expected Result:** Posts correspond to followed users.
+
+<img src="https://github.com/user-attachments/assets/2b98877e-9c32-4552-896f-8badaf75f030" width="300">
+
 
 ---
 
@@ -914,6 +921,8 @@ FR12
 - **Steps:** Open the social feed.  
 - **Expected Result:** The newly created post appears in the feed.
 
+<img src="https://github.com/user-attachments/assets/ec39bf24-877b-4511-a38e-dfa0ab6be56e" width="300"> <img src="https://github.com/user-attachments/assets/dfb503cc-50ed-446f-81aa-624fea40a89b" width="300">
+
 ---
 
 ### US14 – View User Profile
@@ -934,6 +943,8 @@ FR12
 **TC-US14-02 – Verify profile information display** - **Precondition:** The user is on the Profile screen.  
 - **Steps:** Observe the displayed data.  
 - **Expected Result:** The profile picture, username, and basic details are visible and correctly aligned.
+
+<img src="https://github.com/user-attachments/assets/dfb503cc-50ed-446f-81aa-624fea40a89b" width="300">
 
 ---
 
