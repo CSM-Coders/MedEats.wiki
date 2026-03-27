@@ -743,9 +743,7 @@ The completed user stories for this sprint are US01, US05, US06, US08, US09, US1
 - **Steps:** Tap the primary action button (Continue/Start).  
 - **Expected Result:** The app navigates smoothly to the subsequent screen without crashing.
 
-![AC8560B6-83AB-43D7-9847-2B7BB4AA095C_1_101_o](https://github.com/user-attachments/assets/135f432e-a36b-47e7-83db-a8d484da11d2)
 <img src="https://github.com/user-attachments/assets/135f432e-a36b-47e7-83db-a8d484da11d2" width="300">
-
 
 ### US05 – Display Restaurants on Map
 **Description:**  
@@ -775,6 +773,8 @@ FR05, FR09
 - **Precondition:** Map is displayed.  
 - **Steps:** Pan and zoom the map.  
 - **Expected Result:** The map responds correctly and the UI does not freeze.
+
+<img src="https://github.com/user-attachments/assets/8eeed57e-ca72-4920-9d61-609356c3a302" width="300"><img src="https://github.com/user-attachments/assets/dbc0d565-b63e-4c65-90ed-0d1cc8a9467c" width="300">
 
 ---
 
