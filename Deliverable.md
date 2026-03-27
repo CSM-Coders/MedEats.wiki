@@ -774,7 +774,7 @@ FR05, FR09
 - **Steps:** Pan and zoom the map.  
 - **Expected Result:** The map responds correctly and the UI does not freeze.
 
-<img src="https://github.com/user-attachments/assets/8eeed57e-ca72-4920-9d61-609356c3a302" width="300"><img src="https://github.com/user-attachments/assets/dbc0d565-b63e-4c65-90ed-0d1cc8a9467c" width="300">
+<img src="https://github.com/user-attachments/assets/8eeed57e-ca72-4920-9d61-609356c3a302" width="300"> <img src="https://github.com/user-attachments/assets/dbc0d565-b63e-4c65-90ed-0d1cc8a9467c" width="300">
 
 ---
 
