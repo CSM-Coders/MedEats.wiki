@@ -951,17 +951,7 @@ FR12
 ### Test Execution and Bug Reporting
 Manual functional tests were mainly executed on the currently implemented MVP V1 functionalities of the **Home** module. The main validation focus was on map loading, marker visualization, search by name or category, restaurant popup display, and geolocation usage.
 
-Each functional test case should be linked to its corresponding user story and acceptance criteria in the project management tool. Execution evidence should include screenshots, recordings, or links to the test records.
-
-<!-- Add screenshots or short screen recordings here for each executed test case. -->
-<!-- Example: TC-US05-01 evidence, TC-US06-01 evidence, TC-US08-01 evidence, etc. -->
-<!-- Remember to upload evidence for the most representative tests of the Home module. -->
-
-If an issue is found during execution, it should be documented as a bug and associated with the corresponding user story and test case. This helps maintain traceability between what was planned, what was tested, and what needs to be fixed.
-
-<!-- Add links or screenshots of reported bugs here. -->
-<!-- Example: bug linked to TC-US08-01 if the restaurant details do not open correctly. -->
-<!-- If no bugs were found, you can write: "No bugs were reported during the execution of the selected test cases." -->
+While executing the test cases, there wasn't any bugs evidenced, therefore, we don't need to report any.
 
 ### HU–TC–Bug Traceability
 The test design for MedEats Sprint 1 is based on the actual backlog, so each test case is tied to a real user story and related functional requirements. This keeps the validation process organized and makes it easier to connect user needs, test execution, and bug tracking.
