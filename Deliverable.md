@@ -1050,3 +1050,102 @@ The repository is structured around a client-server mobile architecture, includi
 This structure provides a solid technical foundation for a scalable mobile application and shows that repository organization, version control, and system modularity are part of the development process.
 
 ---
+
+# Sprint 2 
+
+## 4. Finances
+
+### Pre-Operation Budget
+Below is the global budget for the project's execution. The items have been adapted for the needs of a mobile application in React Native and a Django backend.
+
+| ITEMS | UNIT | UNIT COST | QUANTITY | SUBTOTAL |
+| :--- | :--- | :--- | :--- | :--- |
+| **PERSONNEL** | Full-Stack Developer (CSMJ) | $3,500,000 COP | 4 |$ 14,000,000 COP |
+| **EQUIPMENT** | Laptops and mobile testing devices | $4,000,000 COP | 4 |$ 16,000,000 COP |
+| **DIGITAL ASSET LICENSES** | Apple Developer Account / Play Store / GitHub Pro | $400,000 COP | 1 |$ 400,000 COP |
+| **TRANSPORTATION** | Travel expenses for meetings in Medellín | $50,000 COP | 10 |$ 500,000 COP |
+| **INTELLECTUAL PROPERTY REGISTRATION** | SIC Registration and Chamber of Commerce | $1,200,000 COP | 1 |$ 1,200,000 COP |
+| **ADVERTISING** | Initial Ads on social media for restaurants | $500,000 COP | 1 |$ 500,000 COP |
+| **TOTAL** | | | | **$ 32,600,000 COP** |
+
+Once the table above is completed, you have the budget of what it would cost to develop the product or service to bring it to market; that is when the operation begins.
+
+### Operation Budget
+Once the budget to develop the product is established, we proceed to budget the cost of its distribution, sale, and use.
+
+**Fixed Costs**
+Costs that remain independent of the number of products or clients, estimate their approximate monthly value.
+
+| Item | Monthly value |
+| :--- | :--- |
+| Cloud server for Django backend (e.g., AWS/DigitalOcean) | $ 250,000 COP |
+| Hosted PostgreSQL Database | $ 150,000 COP |
+| General platform maintenance | $ 1,500,000 COP |
+
+**Variable Costs**
+These are costs associated with the number of products or clients.
+
+| Item | Value per unit or client |
+| :--- | :--- |
+| Maps / Geolocation API consumption per order | $ 15 COP |
+| Technical support and induction per new allied restaurant | $ 50,000 COP |
+
+---
+
+## 5. Risks
+
+### Risk Inventory
+The possible risks associated with the development and operation of the project are identified:
+
+| Code | Risk | Description |
+| :--- | :--- | :--- |
+| **R1** | Django backend crash | Cloud services interruption affecting the flow of restaurant information. |
+| **R2** | Mobile-backend network instability | Loss of connection between the React Native app and the API, affecting order synchronization. |
+| **R3** | App store rejection | Apple App Store or Google Play Store policies reject the mobile app build. |
+| **R4** | Payment gateway integration delay | Technical difficulties integrating local payment methods in Medellín within the mobile app. |
+
+### RACI Matrix
+The RACI matrix (R: Responsible, A: Accountable, C: Consulted, I: Informed) is used to establish the level of involvement of the people in the project; including the Product Owner.
+
+| Risk management activity | Product Owner (PO) | Scrum Master (SM) | Tech Lead (TL) | Stakeholder (Restaurants) |
+| :--- | :--- | :--- | :--- | :--- |
+| 1. Identify risks | A | R | C | I |
+| 2. Configure fault-tolerant architecture (R1) | I | A | R | I |
+| 3. Troubleshoot network connection issues (R2) | I | C | R | I |
+| 4. Adapt policies for App stores (R3) | A | R | R | C |
+
+### Mitigation Strategies
+After identifying and analyzing the risks associated with the project, at least one strategy must be proposed to mitigate or contain each of them.
+
+* **R1 (Backend crash):** Implement load balancers and automated daily backups on the Django database. Constant monitoring of server health.
+* **R2 (Network instability):** Handle offline states in React Native, allowing the app to cache data locally and sync it with the Django backend in Medellín as soon as the network is restored.
+* **R3 (App store rejection):** Exhaustively review design guidelines (Human Interface Guidelines for iOS, Material Design for Android) before submitting for review.
+
+---
+
+## Usability Testing Protocol
+Plan usability testing with the end users who will use the system, using the "Usability Testing Protocol" as a reference. You should only plan the tests; their execution will be carried out during Sprint 3.
+
+| Tasks | Protocol |
+| :--- | :--- |
+| **Restaurant Administration:** Create a new dish on the menu. | **Guiding question:** Are the tasks written in an understandable way?<br>The user must log into the backend and add a dish (name, price, photo) in less than 2 minutes. |
+| **Order Management:** Accept an incoming order on the mobile app. | **Guiding question:** Do the tasks represent real user objectives?<br>The user (restaurant) must be able to view the alert on their React Native device and confirm the receipt of the order with a maximum of 2 screen taps. |
+| **Hypotheses and Questions** | **Hypothesis:** The hybrid navigation designed in React Native is intuitive enough for restaurant owners in Medellín to master on their first try.<br>**Evaluation criteria:** Success rate when creating the dish, errors made when navigating the bottom menus, overall satisfaction level (scale of 1 to 5). |
+
+---
+
+## Automated Software Testing
+The project must have an automated testing strategy that guarantees the quality and proper functioning of the application.
+
+| Feature | Test Type | Justification |
+| :--- | :--- | :--- |
+| **Django API Endpoints:** Authentication and creation of restaurant entities. | Unit / Integration | Argue why that type of test was chosen for the particular feature: Ensures that validations and entity-relationship models work before exposing them to the mobile app. |
+| **Full order flow:** From the React Native app to the backend. | Scenarios / E2E | Verifies the network communication between the mobile device and the API, a critical point detected during development. |
+| **Mobile view rendering:** Loading the restaurant list. | Unit (Jest) | Allows validating the happy path (list with data) and an alternative flow (loading state or network error) without relying on the active backend. |
+
+All delivered features must be covered by at least two automated tests. One that contemplates the happy path, and another for an alternative flow. 
+
+**Additional Technical Notes:**
+* Elements detected in Sprint 1 by static code analysis tools must be corrected.
+* Run automated tests on every pull request on GitHub and prevent a merge if the tests fail.
+* Keep track of code coverage.
