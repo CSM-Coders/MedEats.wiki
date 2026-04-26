@@ -1060,21 +1060,20 @@ Below is the global budget for the project's execution. The items have been adap
 
 | ITEMS | UNIT | UNIT COST | QUANTITY | SUBTOTAL |
 | :--- | :--- | :--- | :--- | :--- |
-| **PERSONNEL** | Full-Stack Developer (CSMJ) | $3,500,000 COP | 4 |$ 14,000,000 COP |
-| **EQUIPMENT** | Laptops and mobile testing devices | $4,000,000 COP | 4 |$ 16,000,000 COP |
+| **PERSONNEL** | Full-Stack Developer (CSM) | $3,500,000 COP | 3 |$ 10,500,000 COP |
+| **EQUIPMENT** | Laptops and mobile testing devices | $4,000,000 COP | 3 |$ 12,000,000 COP |
 | **DIGITAL ASSET LICENSES** | Apple Developer Account / Play Store / GitHub Pro | $400,000 COP | 1 |$ 400,000 COP |
 | **TRANSPORTATION** | Travel expenses for meetings in Medellín | $50,000 COP | 10 |$ 500,000 COP |
 | **INTELLECTUAL PROPERTY REGISTRATION** | SIC Registration and Chamber of Commerce | $1,200,000 COP | 1 |$ 1,200,000 COP |
 | **ADVERTISING** | Initial Ads on social media for restaurants | $500,000 COP | 1 |$ 500,000 COP |
-| **TOTAL** | | | | **$ 32,600,000 COP** |
+| **TOTAL** | | | | **$ 25,100,000 COP** |
 
-Once the table above is completed, you have the budget of what it would cost to develop the product or service to bring it to market; that is when the operation begins.
 
 ### Operation Budget
 Once the budget to develop the product is established, we proceed to budget the cost of its distribution, sale, and use.
 
 **Fixed Costs**
-Costs that remain independent of the number of products or clients, estimate their approximate monthly value.
+Costs that remain independent of the number of products or clients.
 
 | Item | Monthly value |
 | :--- | :--- |
@@ -1104,6 +1103,18 @@ The possible risks associated with the development and operation of the project 
 | **R3** | App store rejection | Apple App Store or Google Play Store policies reject the mobile app build. |
 | **R4** | Payment gateway integration delay | Technical difficulties integrating local payment methods in Medellín within the mobile app. |
 
+
+### Probability and Impact Matrix
+Identified risks are evaluated below to determine their severity and prioritize attention.
+
+**MedEats Risk Evaluation:**
+| Code | Risk | Probability | Impact | Risk Level |
+| :--- | :--- | :--- | :--- | :--- |
+| **R1** | Django backend crash | Unlikely | Critical | **Moderate Risk** |
+| **R2** | Network instability | Very Likely | Moderate | **Moderate Risk** |
+| **R3** | App store rejection | Possible | Catastrophic | **High Risk** |
+| **R4** | Payment gateway delay | Possible | Marginal | **Low Risk** |
+
 ### RACI Matrix
 The RACI matrix (R: Responsible, A: Accountable, C: Consulted, I: Informed) is used to establish the level of involvement of the people in the project; including the Product Owner.
 
@@ -1117,9 +1128,10 @@ The RACI matrix (R: Responsible, A: Accountable, C: Consulted, I: Informed) is u
 ### Mitigation Strategies
 After identifying and analyzing the risks associated with the project, at least one strategy must be proposed to mitigate or contain each of them.
 
-* **R1 (Backend crash):** Implement load balancers and automated daily backups on the Django database. Constant monitoring of server health.
-* **R2 (Network instability):** Handle offline states in React Native, allowing the app to cache data locally and sync it with the Django backend in Medellín as soon as the network is restored.
-* **R3 (App store rejection):** Exhaustively review design guidelines (Human Interface Guidelines for iOS, Material Design for Android) before submitting for review.
+* **R3 (App store rejection) - HIGH RISK:** Exhaustively review design guidelines (Human Interface Guidelines for iOS, Material Design for Android) before submitting for review. Perform tests with TestFlight/Internal Testing and ensure all anti-piracy policies are met.
+* **R1 (Backend crash) - MODERATE RISK:** Implement load balancers and automated daily backups on the Django database. Constant monitoring of server health.
+* **R2 (Network instability) - MODERATE RISK:** Handle offline states in React Native, allowing the app to cache data locally and sync it with the Django backend as soon as the network is restored.
+* **R4 (Payment delay) - LOW RISK:** Use official and tested SDKs from local payment gateways (e.g., Wompi, PSE, MercadoPago) and have cash payment enabled as a temporary contingency plan.
 
 ---
 
