@@ -1167,3 +1167,6 @@ The project has an automated testing strategy to guarantee the quality and prope
 | **US14 – View User Profile** (UI Mobile) | Unit (Jest) | **Happy Path:** Displays user information (name, photo, follower counters).<br>**Alternative Flow:** Renders a default avatar if the user does not have a profile photo configured.<br>*Justification:* Allows testing conditional UI rendering based on the profile state. |
 | **US17 – Mark Restaurants as Favorites** (Backend API) | Integration | **Happy Path:** Successfully adds the restaurant ID to the user profile's favorites list.<br>**Alternative Flow:** Returns a 404 Not Found error if attempting to favorite a restaurant that was deleted from the system.<br>*Justification:* Prevents data inconsistencies and orphaned references in the database. |
 
+<img width="1071" height="544" alt="image" src="https://github.com/user-attachments/assets/9a288c8a-751b-4326-b5f1-4cc592243141" />
+<img width="854" height="130" alt="image" src="https://github.com/user-attachments/assets/884d0279-dbe7-4b09-8ff7-1b4f27285810" />
+
