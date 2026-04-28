@@ -1170,3 +1170,4 @@ The project has an automated testing strategy to guarantee the quality and prope
 <img width="1071" height="544" alt="image" src="https://github.com/user-attachments/assets/9a288c8a-751b-4326-b5f1-4cc592243141" />
 <img width="854" height="130" alt="image" src="https://github.com/user-attachments/assets/884d0279-dbe7-4b09-8ff7-1b4f27285810" />
 
+"[DEUDA TÉCNICA DETECTADA] - El endpoint de favoritos arroja KeyError 500 en vez de 400 Bad Request cuando el restaurante no existe. Pendiente de refactorizar en views.py línea 216."
