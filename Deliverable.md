@@ -1147,17 +1147,24 @@ Plan usability testing with the end users who will use the system, using the "Us
 ---
 
 ## Automated Software Testing
-The project must have an automated testing strategy that guarantees the quality and proper functioning of the application.
 
-| Feature | Test Type | Justification |
+The project has an automated testing strategy to guarantee the quality and proper functioning of the application, covering the 14 User Stories (US) committed and marked as completed for this Sprint.
+
+| Feature (User Story) | Test Type | Justification |
 | :--- | :--- | :--- |
-| **Django API Endpoints:** Authentication and creation of restaurant entities. | Unit / Integration | Argue why that type of test was chosen for the particular feature: Ensures that validations and entity-relationship models work before exposing them to the mobile app. |
-| **Full order flow:** From the React Native app to the backend. | Scenarios / E2E | Verifies the network communication between the mobile device and the API, a critical point detected during development. |
-| **Mobile view rendering:** Loading the restaurant list. | Unit (Jest) | Allows validating the happy path (list with data) and an alternative flow (loading state or network error) without relying on the active backend. |
+| **US01 – Display Welcome Screen** (UI Mobile) | Unit (Jest) | **Happy Path:** The welcome screen components render correctly without errors.<br>**Alternative Flow:** The screen gracefully handles the state if graphic assets (images) take time to load.<br>*Justification:* Isolates the initial view in React Native to ensure a stable first contact. |
+| **US02 – User Registration** (Backend API) | Integration | **Happy Path:** Successfully creates the new user in PostgreSQL returning a 201 Created code.<br>**Alternative Flow:** Returns a 400 Bad Request error if attempting to register an existing email.<br>*Justification:* Ensures the integrity of identity data before allowing access. |
+| **US03 – User Login** (Backend API) | Integration | **Happy Path:** Validates the successful generation of the JWT token when entering valid credentials.<br>**Alternative Flow:** Returns a 401 Unauthorized error if the password or email is incorrect.<br>*Justification:* Protects the private endpoints of the system in Django. |
+| **US04 – User Logout** (App/API Integration) | End-to-End (E2E) | **Happy Path:** The local token is destroyed in the app and the user is redirected to the login screen.<br>**Alternative Flow:** If there is a network error when notifying the backend, the mobile app still forces a local logout for security.<br>*Justification:* Validates the complete lifecycle of the user session. |
+| **US05 – Display Restaurants on Map** (UI Mobile) | Unit / Integration | **Happy Path:** The map renders the restaurant pins using mock coordinates.<br>**Alternative Flow:** Displays a friendly message requesting permissions if the user denies location access.<br>*Justification:* Tests the handling of native map components without consuming excessive quota from the real API. |
+| **US06 – Search Restaurants by Name** (Backend API) | Unit (Django) | **Happy Path:** The endpoint returns a list of restaurants matching the search string.<br>**Alternative Flow:** Returns an empty array `[]` and a 200 code if no restaurant matches the search.<br>*Justification:* Validates the performance and accuracy of database queries. |
+| **US08 – View Restaurant Details from Map** (UI Mobile) | Unit (Jest) | **Happy Path:** Tapping a pin on the map correctly displays the modal with the restaurant information.<br>**Alternative Flow:** Shows a loading state (skeleton) if the extra restaurant information takes time to arrive from the server.<br>*Justification:* Guarantees that smooth navigation between the general view and the detail works. |
+| **US09 – Filter Restaurants** (Backend API) | Integration | **Happy Path:** The system returns restaurants correctly filtered by category or rating.<br>**Alternative Flow:** The endpoint ignores malformed filtering parameters and returns the default list.<br>*Justification:* Ensures that food discovery business rules are applied correctly. |
+| **US10 – View Social Feed** (UI Mobile) | Unit (Jest) | **Happy Path:** The feed renders the list of posts sequentially and allows scrolling.<br>**Alternative Flow:** If the user follows no one or there are no posts, renders an "Empty Feed" component.<br>*Justification:* Isolates the React Native interface to validate the performance of long lists (FlatList). |
+| **US11 – Create Social Post** (App to Backend) | E2E (End-to-End) | **Happy Path:** The post is created in the app, travels to the backend, and immediately reflects on the user's feed.<br>**Alternative Flow:** If the text exceeds the character limit, the mobile form blocks the submission and shows an alert.<br>*Justification:* Validates the critical flow of user-generated content (UGC) between client and server. |
+| **US12 – Like and Comment on Posts** (Backend API) | Integration | **Happy Path:** The like counter increments in the database and the User-Post relationship is registered.<br>**Alternative Flow:** If a user attempts to like the same post twice, the system interprets it as an *unlike* or ignores the request to prevent duplication.<br>*Justification:* Maintains the consistency of social interactions. |
+| **US13 – Follow and Unfollow Users** (Backend API) | Integration | **Happy Path:** Correctly updates the relationship tables (followers/following) in PostgreSQL.<br>**Alternative Flow:** The system blocks and returns an error if a user tries to send a follow request to themselves.<br>*Justification:* Ensures the core logic of the platform's social network. |
+| **US14 – View User Profile** (UI Mobile) | Unit (Jest) | **Happy Path:** Displays user information (name, photo, follower counters).<br>**Alternative Flow:** Renders a default avatar if the user does not have a profile photo configured.<br>*Justification:* Allows testing conditional UI rendering based on the profile state. |
+| **US17 – Mark Restaurants as Favorites** (Backend API) | Integration | **Happy Path:** Successfully adds the restaurant ID to the user profile's favorites list.<br>**Alternative Flow:** Returns a 404 Not Found error if attempting to favorite a restaurant that was deleted from the system.<br>*Justification:* Prevents data inconsistencies and orphaned references in the database. |
 
-All delivered features must be covered by at least two automated tests. One that contemplates the happy path, and another for an alternative flow. 
-
-**Additional Technical Notes:**
-* Elements detected in Sprint 1 by static code analysis tools must be corrected.
-* Run automated tests on every pull request on GitHub and prevent a merge if the tests fail.
-* Keep track of code coverage.
+*Technical Note:* All delivered features are covered by at least two automated tests (Happy path and alternative flow). 
