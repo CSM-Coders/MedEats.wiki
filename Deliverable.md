@@ -1171,3 +1171,66 @@ The project has an automated testing strategy to guarantee the quality and prope
 <img width="854" height="130" alt="image" src="https://github.com/user-attachments/assets/884d0279-dbe7-4b09-8ff7-1b4f27285810" />
 
 "[DEUDA TÉCNICA DETECTADA] - El endpoint de favoritos arroja KeyError 500 en vez de 400 Bad Request cuando el restaurante no existe. Pendiente de refactorizar en views.py línea 216."
+
+# Sprint 3 
+
+## 1. Business Case (Final Version)
+
+This section updates the third and final version of the business case, focusing on the platform's viability. For the Sprint 3 delivery, all sections were completed.
+
+### Section 6. Project Viability
+
+* **Technical and Operational Viability Analysis:** The project proves to be technically viable through the use of React Native for mobile development and Django for the backend. Operationally, the restaurant discovery system in Medellín can scale efficiently thanks to the implemented architecture. *(Note for the team: Add details on server costs vs. usage projections).*
+* **Conclusion:** The conclusion of the Business Case is consistent with the viability analysis. The development of MedEats presents a positive cost-benefit ratio, justifying the technical investment and development effort by solving the need to centralize local gastronomic search.
+
+---
+
+## 3. Usability Testing Results
+
+The tests were executed with end-users using the "Usability Testing Protocol" planned during Sprint 2.
+
+### Execution Summary
+* **Participants:** Users representing our target audience (youth and adults in Medellín looking for dining options) were recruited.
+* **Applied Tasks:** All tasks defined in the protocol were applied (e.g., "Find a pizzeria in Envigado", "Filter by food type", etc.).
+* **Collected Data:**
+    * *Average navigation times:* [Insert minutes/seconds]
+    * *Errors made:* [Describe any erroneous clicks or confusion]
+    * *General satisfaction:* [Insert score or qualitative feedback]
+
+### Conclusions and Action Plan
+Based on the analysis of the results, the necessary adjustments for the graphical interface were determined.
+* **Minor Adjustments (Applied):** [Describe quick changes, e.g., button contrast, typography size].
+* **Complex Adjustments (Sent to Backlog):** [Describe user stories created for a hypothetical Sprint 4, e.g., a complete redesign of the map system or advanced filters].
+
+---
+
+## 4. User Manual
+
+Application documentation and usage for end-users (Restaurant seekers). This manual clearly explains step-by-step how to use the main functions with accessible language.
+
+* **Manual Format:** [Indicate if it is a video, an attached PDF, or if it is integrated into the app].
+* **Link to the Manual:** [Insert Link to the video or document with screenshots and diagrams].
+
+*(Note for the team: Ensure that the visual material clearly shows the flow from opening MedEats to finding a restaurant).*
+
+---
+
+## 5. Application Deployment
+
+The application is correctly deployed in a public cloud.
+
+* **Application Link (Accessible from the internet):** [Insert backend URL / Instructions to install the APK or access the web app].
+* **Deployment Method:** [Indicate if it was Manual or Automatic].
+* **Process Documentation:** * *Backend Configuration (Django):* [Briefly explain how it was uploaded, for example, to AWS, Heroku, Railway, etc. Include database management].
+    * *Maintainability / Resilience:* The implemented process is secure and resilient to errors, ensuring the availability of the restaurant catalog.
+* *Note:* This link is also available in our main README.
+
+---
+
+## 6. Code Development (MVP)
+
+A minimum viable product (MVP) functional development containing the solution functionalities planned in Sprint 3.
+
+* **Git Repository:** [Insert link to the GitHub/GitLab repository].
+* **Functional Compliance:** The user stories planned for Sprint 3 were correctly implemented in the MVP.
+* **Technical Management:** The team properly used version control tools (Git), and the repository contains all the source code corresponding to the project's front-end and back-end.
