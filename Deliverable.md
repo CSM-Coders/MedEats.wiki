@@ -1227,6 +1227,102 @@ A proper analysis of the results was conducted, and coherent conclusions were dr
 
 ---
 
+## 3. Final Test Report (according to SEQUAL speech)
+
+### Executive Summary
+- **Objective:** Validate functional correctness, integrations, stability and readiness for production release.
+- **Scope:** Functional tests, API integration tests, mobile UI flows, critical workflows (signup/login, create post, restaurant detail & menu PDF, map/geolocation), basic load checks and authentication security.
+- **Test Period:** 2026-05-01 — 2026-05-20
+- **Evaluated Build / Source:** Local workspace (tests executed locally)
+
+### Critical Components
+- Authentication & Session Management
+- Content Publishing (media uploads, posts)
+- Restaurant Detail & Menu PDF
+- Map & Geolocation
+- Privacy & Permissions
+- External Integrations (media CDN, maps provider)
+- Data Persistence (DB operations for restaurants, reviews, saved lists)
+
+
+### Test Coverage (executed)
+- **Mobile (Jest)**
+  - Test runner: `jest` (jest-expo preset)
+  - Test suites executed: 1
+  - Total tests: 10
+  - Passed: 10, Failed: 0, Pending: 0
+  - Execution time (local): ~4.7 s (per test run)
+ 
+- **Backend (Django)**
+  - Test runner: `manage.py test` (Django test client)
+  - Settings used for test run: `config.test_settings` (SQLite in-memory)
+  - Total tests executed: 38
+  - Passed: 38, Failed: 0
+  - Test run duration: 83.135 s
+  - Coverage (focused on apps `accounts` and `restaurants`): approximately **70%** overall on those modules (detailed per-file coverage produced locally). Notes: some files in `restaurants` have low coverage while others are well-covered; `accounts` coverage ranges roughly in the mid-high range.
+
+
+### Measured Metrics (collected during local runs)
+- **Backend test run:** Ran 38 tests in 83.135s — result: OK.
+- **Mobile unit tests:** 10 tests passed (UI smoke/assertions), total run ~4.7s.
+- **Coverage (backend apps):**
+  - Accounts / Restaurants combined coverage: ~70%.
+
+
+### Risks (based on test results and coverage)
+- **Risk: Insufficient coverage in backend (`restaurants` app)**
+  - Evidence: coverage report shows variance across files and some low-coverage modules.
+  - Impact: Medium — untested code paths may hide regressions.
+  - Mitigation: Add unit tests for the uncovered functions and add integration tests for critical endpoints.
+
+- **Risk: No automated mobile coverage collected**
+  - Evidence: Jest executed but coverage not produced in the artifacts saved.
+  - Impact: Low-Medium — UI behavior is validated by tests but coverage helps quantify gaps.
+  - Mitigation: Add coverage run to CI test job (`--coverage`) and record reports.
+
+- **Risk: External integrations not stress-tested**
+  - Evidence: Local runs validated functional behavior only, no load/perf tests executed.
+  - Impact: High for production traffic spikes.
+  - Mitigation: Schedule load tests (k6/Locust/JMeter) against staging with realistic traffic.
+
+
+### Residual Risk & Organizational Tolerance
+- **Residual risk after current local validation:** Medium.
+- **Acceptable residual:** Medium only if feature flags, monitoring and rollback procedures are in place. Do NOT accept unresolved high-impact risks (auth outages, data loss).
+
+
+### Contingency & Mitigation Actions
+- Immediate (0–7 days)
+  - Add missing unit tests for low-coverage `restaurants` modules.
+  - Add a Jest coverage run to mobile test script and store `coverage` artifacts.
+  - Run backend tests in CI using the same `config.test_settings` (or better: a CI-managed PostgreSQL test instance) and publish coverage reports.
+- Short term (1–3 weeks)
+  - Implement full-scale performance tests for critical endpoints (auth, media upload, restaurant detail).
+  - Harden media pipeline (resumable uploads, server-side validation) and add E2E tests for upload flows.
+- Release-time
+  - Release behind feature flags for media-intensive features.
+  - Ensure runbooks and on-call rota for first 72 hours after release.
+
+
+### Evidence & Traceability 
+- Mobile test: (10 tests passed).
+- Backend test outputs: Django test run output (38 tests, OK).
+
+
+### Key Metrics & Interpretation 
+- **Backend test pass rate:** 100% (38/38). Interpretation: test suite stable locally.
+- **Mobile test pass rate:** 100% (10/10). Interpretation: basic UI smoke tests pass.
+- **Coverage (accounts+restaurants):** ~70%. Interpretation: coverage below ideal (>=80–90% for critical modules); prioritize increasing tests on uncovered restaurant endpoints and business logic.
+
+
+### Recommendations (Go/No-Go guidance based on local metrics)
+- **Blockers (must be addressed before unrestricted production release):**
+  - Increase automated test coverage for critical backend modules (raise to ≥ 80% for `restaurants`/`accounts` if possible).
+  - Add mobile coverage collection to CI and ensure coverage artifacts are stored.
+  - Add staging load tests simulating expected peak traffic.
+
+---
+
 ## 4. User Manual
 
 # User Manual - MedEats
@@ -1532,19 +1628,7 @@ This manual already of the application rendering on the mobile device:
 
 ---
 
-## 5. Application Deployment
-
-The application is correctly deployed in a public cloud.
-
-* **Application Link (Accessible from the internet):** [Insert backend URL / Instructions to install the APK or access the web app].
-* **Deployment Method:** [Indicate if it was Manual or Automatic].
-* **Process Documentation:** * *Backend Configuration (Django):* [Briefly explain how it was uploaded, for example, to AWS, Heroku, Railway, etc. Include database management].
-    * *Maintainability / Resilience:* The implemented process is secure and resilient to errors, ensuring the availability of the restaurant catalog.
-* *Note:* This link is also available in our main README.
-
----
-
-## 6. Code Development (MVP)
+## 4. Code Development (MVP)
 
 A minimum viable product (MVP) functional development containing the solution functionalities planned in Sprint 3.
 
