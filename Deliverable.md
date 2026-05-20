@@ -1229,13 +1229,6 @@ A proper analysis of the results was conducted, and coherent conclusions were dr
 
 ## 4. User Manual
 
-Application documentation and usage for end-users. This manual clearly explains step-by-step how to use the main functions with accessible language.
-
-* **Manual Format:** [Indicate if it is a video, an attached PDF, or if it is integrated into the app].
-* **Link to the Manual:** [Insert Link to the video or document with screenshots and diagrams].
-
-*(Note for the team: Ensure that the visual material clearly shows the flow from opening MedEats to finding a restaurant).*
-
 # User Manual - MedEats
 
 ## 1. Objective of the manual
@@ -1475,29 +1468,37 @@ Can:
 5. Uploads the PDF file with the menu.
 6. Saves changes and navigates to the detail view to check how clients will see their profile.
 
-## 7. Visual elements required for client delivery
+## 7. Visual elements 
 
-This manual already includes a diagram and a visual flow. For a final, client-ready delivery, it is essential to replace the following code blocks with actual screenshots of the application rendering on the mobile device:
+This manual already of the application rendering on the mobile device:
 
 - Initial screen (Welcome).
+<img width="590" height="1280" alt="WhatsApp Image 2026-05-20 at 12 57 59 PM" src="https://github.com/user-attachments/assets/1ccb30ff-ac02-4e57-86dc-34d8754ef90f" />
+
 - Registration (account type selection).
+<img width="590" height="1280" alt="WhatsApp Image 2026-05-20 at 12 58 29 PM" src="https://github.com/user-attachments/assets/afea6719-05ef-4f6b-a8bc-abf14b9feadc" />
+
 - Home with map and deployed filters.
+<img width="590" height="1280" alt="WhatsApp Image 2026-05-20 at 12 59 11 PM" src="https://github.com/user-attachments/assets/ebb802d2-c801-42b8-b221-5a8965fe1280" />
+
 - Feed showing interactions (likes/comments).
+<img width="590" height="1280" alt="WhatsApp Image 2026-05-20 at 1 00 20 PM" src="https://github.com/user-attachments/assets/cea5f1ad-e4a8-4400-ba2b-71684263dab6" />
+
 - Create screen with the filled form.
+<img width="590" height="1280" alt="WhatsApp Image 2026-05-20 at 1 00 20 PM (1)" src="https://github.com/user-attachments/assets/e4113f55-02b2-4f44-adbc-b493cc0f5260" />
+
 - Restaurant detail showing the PDF menu button and reviews.
+<img width="590" height="1280" alt="WhatsApp Image 2026-05-20 at 1 01 02 PM" src="https://github.com/user-attachments/assets/77d43908-5f28-4697-921a-4a07a8b145a0" />
+
 - Profile (showing the Posts/Saved/Visited tabs).
+<img width="590" height="1280" alt="WhatsApp Image 2026-05-20 at 1 01 34 PM" src="https://github.com/user-attachments/assets/fe835d57-bb35-4114-a0fb-27b8872f2cec" />
+
 - Notifications (incoming requests).
+<img width="590" height="1280" alt="WhatsApp Image 2026-05-20 at 1 01 42 PM" src="https://github.com/user-attachments/assets/f418c482-4436-4bad-8f7e-d46b81d26ec8" />
+
 - My restaurant (administration form and locations).
+<img width="590" height="1280" alt="WhatsApp Image 2026-05-20 at 1 02 34 PM" src="https://github.com/user-attachments/assets/9a5ee0a5-95b7-4afa-883d-3a816ed8392c" />
 
-**Screenshot insertion template in Markdown:**
-```md
-![Screenshot name](../images/screenshot-name.png)
-```
-
-**Format suggestions for screenshots:**
-- **Resolution:** Use a vertical format (e.g., 1080 x 1920) representative of mobile devices.
-- **Signaling:** Include 1 or 2 visual callouts (colored circles or arrows) over the key buttons described in the step-by-step guide.
-- **Context:** Add a short caption below each screenshot explaining the main action.
 
 ## 8. Frequently asked questions / Troubleshooting
 
@@ -1547,6 +1548,6 @@ The application is correctly deployed in a public cloud.
 
 A minimum viable product (MVP) functional development containing the solution functionalities planned in Sprint 3.
 
-* **Git Repository:** [Insert link to the GitHub/GitLab repository].
+* **Git Repository:** https://github.com/CSM-Coders/MedEats
 * **Functional Compliance:** The user stories planned for Sprint 3 were correctly implemented in the MVP.
 * **Technical Management:** The team properly used version control tools (Git), and the repository contains all the source code corresponding to the project's front-end and back-end.
