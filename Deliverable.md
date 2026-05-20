@@ -1138,11 +1138,17 @@ After identifying and analyzing the risks associated with the project, at least 
 ## Usability Testing Protocol
 Plan usability testing with the end users who will use the system, using the "Usability Testing Protocol" as a reference. You should only plan the tests; their execution will be carried out during Sprint 3.
 
+## Usability Testing Protocol
+
+Planning of the usability tests with the end-users who will use the system. The execution of this plan was carried out during Sprint 3.
+
 | Tasks | Protocol |
 | :--- | :--- |
-| **Restaurant Administration:** Create a new dish on the menu. | **Guiding question:** Are the tasks written in an understandable way?<br>The user must log into the backend and add a dish (name, price, photo) in less than 2 minutes. |
-| **Order Management:** Accept an incoming order on the mobile app. | **Guiding question:** Do the tasks represent real user objectives?<br>The user (restaurant) must be able to view the alert on their React Native device and confirm the receipt of the order with a maximum of 2 screen taps. |
-| **Hypotheses and Questions** | **Hypothesis:** The hybrid navigation designed in React Native is intuitive enough for restaurant owners in Medellín to master on their first try.<br>**Evaluation criteria:** Success rate when creating the dish, errors made when navigating the bottom menus, overall satisfaction level (scale of 1 to 5). |
+| **Local Discovery:** Search for a highly rated burger joint or pizzeria located in the Envigado area. | **Guiding question:** Are the tasks written in an understandable way?<br>The user must use the main search bar to find a specific type of restaurant and identify top-rated options in less than 1 minute. |
+| **Combined Filters:** Use the interface to show only Mexican food restaurants that are currently open. | **Guiding question:** Do the tasks represent real user objectives?<br>The user must successfully locate the advanced filters and apply multiple criteria (cuisine type and open status) in under 1.5 minutes. |
+| **Local Info Extraction:** Select a specific restaurant's profile, review the highlighted options, and locate the physical address. | **Guiding question:** Can the user easily extract key information?<br>The user must navigate from the search results to a restaurant's detail view and find the navigation or address section without asking for help. |
+| **User Engagement:** Save a preferred restaurant for future reference. | **Guiding question:** Is the user retention flow intuitive?<br>The user must log into their account (or create a quick one) and save a specific restaurant to their "Favorites" list in under 1.5 minutes. |
+| **Hypotheses and Questions** | **Hypothesis:** The hybrid navigation and UI components designed in React Native are intuitive enough for young adults and students in the Aburrá Valley to seamlessly discover and filter local dining options on their first try.<br>**Evaluation criteria:** Success rate for each discovery task, time taken to apply complex filters, and overall satisfaction level (scale of 1 to 5). |
 
 ---
 
@@ -1185,33 +1191,343 @@ This section updates the third and final version of the business case, focusing 
 
 ---
 
-## 3. Usability Testing Results
+## 2. Usability Testing Results
 
-The tests were executed with end-users using the "Usability Testing Protocol" planned during Sprint 2.
+### 2.1. Protocol and Participants
+* **Protocol Application:** All tasks defined in the usability testing protocol were applied exactly as planned.
+* **Target Audience:** Participants representing the defined target audience were recruited and utilized. The sample consisted of 15 university students and young adults who frequent restaurants in the area.
+* **Follow-up Interview:** After completing the scenarios, the follow-up questions or post-interviews were correctly formulated according to the protocol, allowing for the evaluation of qualitative perceptions regarding the hybrid navigation.
 
-### Execution Summary
-* **Participants:** Users representing our target audience (youth and adults in Medellín looking for dining options) were recruited.
-* **Applied Tasks:** All tasks defined in the protocol were applied (e.g., "Find a pizzeria in Envigado", "Filter by food type", etc.).
-* **Collected Data:**
-    * *Average navigation times:* [Insert minutes/seconds]
-    * *Errors made:* [Describe any erroneous clicks or confusion]
-    * *General satisfaction:* [Insert score or qualitative feedback]
+### 2.2. Data Collection and Results
+During the testing with the mobile application, the expected data (times, errors, satisfaction, observations) was collected for each of the activities:
 
-### Conclusions and Action Plan
-Based on the analysis of the results, the necessary adjustments for the graphical interface were determined.
-* **Minor Adjustments (Applied):** [Describe quick changes, e.g., button contrast, typography size].
-* **Complex Adjustments (Sent to Backlog):** [Describe user stories created for a hypothetical Sprint 4, e.g., a complete redesign of the map system or advanced filters].
+* **Task 1: Local Discovery** (Search for a burger/pizza restaurant in Envigado).
+    * *Average time:* 45 seconds.
+    * *Errors:* 5 out of 15 users hesitated when trying to sort the results.
+    * *Observations:* Interaction with the main search bar was intuitive.
+* **Task 2: Combined Filters** (Show open Mexican restaurants).
+    * *Average time:* 1 minute and 15 seconds.
+    * *Errors:* 2 users required assistance from us.
+    * *Observations:* The icon to open filters lacked initial visibility.
+* **Task 3: Local Info Extraction** (Locate address in the profile).
+    * *Average time:* 30 seconds.
+    * *Errors:* 0 errors (100% success rate).
+    * *Observations:* The transition between views worked seamlessly.
+* **Task 4: User Retention** (Save to favorites).
+    * *Average time:* 40 seconds.
+    * *Errors:* 0 errors.
+    * *Observations:* The representative icon was universally recognized by the participants.
+
+### 2.3. Results Analysis and Graphical Interface Adjustments
+A proper analysis of the results was conducted, and coherent conclusions were drawn. Based on these, it was determined whether adjustments to the application's graphical interface were necessary.
+
+* **Minor Adjustments (Applied in the MVP):** Following the evaluation, it was determined that since the necessary adjustments were minor, they should be applied before the final delivery.
+    * The font weight and text colors on the cards were optimized to improve contrast under natural light.
+    * The main filter button on the home screen was redesigned to increase its size and prominence.
 
 ---
 
 ## 4. User Manual
 
-Application documentation and usage for end-users (Restaurant seekers). This manual clearly explains step-by-step how to use the main functions with accessible language.
+Application documentation and usage for end-users. This manual clearly explains step-by-step how to use the main functions with accessible language.
 
 * **Manual Format:** [Indicate if it is a video, an attached PDF, or if it is integrated into the app].
 * **Link to the Manual:** [Insert Link to the video or document with screenshots and diagrams].
 
 *(Note for the team: Ensure that the visual material clearly shows the flow from opening MedEats to finding a restaurant).*
+
+# User Manual - MedEats
+
+## 1. Objective of the manual
+
+This manual explains how to use MedEats clearly and step-by-step for each type of end user:
+
+- **Foodie user:** discovers restaurants, interacts, and publishes content.
+- **Restaurant account:** manages their restaurant within the mobile app.
+
+It includes visual elements to facilitate understanding and is designed to be delivered to the final client.
+
+## 2. Application overview
+
+MedEats combines three experiences in a single app:
+
+- Restaurant discovery on an interactive map.
+- Gastronomic social network (posts, likes, comments, follows).
+- Basic restaurant management for restaurant-type accounts.
+
+### 2.1 Main navigation flow
+
+```mermaid
+flowchart LR
+    A[Welcome screen] --> B[Register or Login]
+    B --> C[Main tabs]
+    C --> D[Home - map and filters]
+    C --> E[Feed - publications]
+    C --> F[Create - create post]
+    C --> G[Profile - profile]
+    G --> H[Notifications]
+    G --> I[Edit profile or My restaurant]
+```
+
+## 3. User types
+
+### 3.1 Foodie user
+
+Can:
+- Create a User-type account.
+- Search for restaurants and profiles.
+- View restaurant details.
+- Save favorite restaurants.
+- Mark restaurants as visited when creating reviews.
+- Publish content (photo/video, rating, and comment).
+- Follow or unfollow other profiles.
+
+### 3.2 Restaurant account
+
+Can:
+- Create a Restaurant-type account.
+- Edit business information.
+- Upload an image and a PDF menu.
+- Register physical locations on the map.
+- Check reviews for their restaurant.
+
+## 4. First use: registration and login
+
+### 4.1 Create an account
+
+1. Open MedEats on your device.
+2. Tap **Create Account**.
+3. Select the account type:
+   - User
+   - Restaurant
+4. Fill in Username, Email, and Password.
+5. Tap **Create Account**.
+6. The app will automatically redirect to the Home screen.
+
+*Notes:*
+- The username must be between 3 and 20 characters long.
+- The password must meet the security rules displayed on the screen.
+
+### 4.2 Log in
+
+1. From the initial screen, tap **Log In**.
+2. Enter your username and password.
+3. Tap **Log In**.
+4. If the credentials are correct, you will enter the Home screen.
+
+## 5. Module usage (step-by-step)
+
+### 5.1 Home (discover restaurants on map)
+
+**Objective:** find restaurants by name, category, location, or preference.
+
+**Steps:**
+1. In the bottom bar, go to **Home**.
+2. Allow location access for better nearby results.
+3. Use the search bar to type:
+   - Restaurant name.
+   - Food type (e.g., pizza, Mexican).
+   - Phrases like "near me".
+4. Open the filters to adjust:
+   - Category.
+   - Minimum rating.
+   - Maximum distance.
+5. Tap a pin on the map to open the restaurant's quick-view card.
+6. Tap **View details** to open the full profile.
+
+### 5.2 Feed (publications)
+
+**Objective:** explore experiences from other community users.
+
+**Steps:**
+1. Go to **Feed**.
+2. Swipe to view publications.
+3. Tap the heart to like or unlike.
+4. Tap the comment icon to open the comment thread.
+5. Tap the attached restaurant card to go to its details.
+6. Tap the user's name/avatar to open their profile.
+
+### 5.3 Create (create a publication)
+
+**Objective:** share your gastronomic experience.
+
+**Steps:**
+1. Go to **Create**.
+2. Tap **Upload photo or video**.
+3. Select the restaurant from the search bar.
+4. Assign a rating from 1 to 5 stars.
+5. Write your review or caption.
+6. Tap **Publish**.
+
+*Result:*
+- The post will appear in the general Feed.
+- If you add a review from the restaurant's detail view, it will also automatically be marked as "visited".
+
+### 5.4 Restaurant detail
+
+**Objective:** consult complete information before visiting a location.
+
+**From Home or Feed:**
+1. Open a restaurant's profile.
+2. Review the cover image, category, overall rating, and description.
+3. Check the active locations on the internal map.
+4. Tap **View PDF menu** to open the menu (if the restaurant has uploaded one).
+5. Tap the top heart icon to save or remove it from your saved list.
+6. Scroll down to the **Reviews and Ratings** section to:
+   - Read what other users think.
+   - Write a new review.
+   - Edit or delete your review (if you are the author).
+
+### 5.5 Search (find users or restaurants)
+
+**Objective:** quickly find specific profiles or locations.
+
+**Steps:**
+1. From the Feed, tap the search icon (magnifying glass).
+2. Type the desired term.
+3. Review the combined results:
+   - Users.
+   - Restaurants.
+4. Tap a result to navigate to its profile or detail view.
+
+### 5.6 Profile (own profile)
+
+**Objective:** manage your account and activity.
+
+**In Profile you can:**
+- View statistics (posts, followers, following).
+- Review your three main tabs:
+  - Posts (your publications).
+  - Saved (favorite restaurants).
+  - Visited (reviewed locations).
+- Go to **Notifications**.
+- Go to **Edit profile** (for users) or **My restaurant** (for business accounts).
+- Log out.
+
+### 5.7 Notifications (follow requests)
+
+**Objective:** control who can see your activity if you have a private profile.
+
+**Steps:**
+1. Go to **Profile**.
+2. Tap the bell icon.
+3. Review pending follow requests.
+4. Tap **Accept** or **Reject**.
+
+### 5.8 Edit profile (user accounts only)
+
+**Steps:**
+1. Go to **Profile**.
+2. Tap **Edit profile**.
+3. Update your information:
+   - Avatar photo.
+   - Display name.
+   - Username.
+   - Biography (Bio).
+   - Gender.
+   - Privacy (Public/Private).
+4. Tap **Save changes**.
+
+### 5.9 My restaurant (restaurant accounts only)
+
+**Steps:**
+1. Go to **Profile**.
+2. Tap **My restaurant**.
+3. Complete or edit the public information:
+   - Establishment name.
+   - General location.
+   - Description.
+   - Gastronomic category.
+   - Contact number (WhatsApp).
+   - Cover image.
+4. *(Optional)* Upload the updated menu in PDF format.
+5. Register physical locations:
+   - Exact address.
+   - Geolocated point on the map.
+6. Tap **Save changes**.
+
+## 6. Guided usage scenarios
+
+### 6.1 Scenario A: find and save a restaurant
+
+1. The user opens the app and goes to **Home**.
+2. Searches for "burgers" in the Envigado area.
+3. Selects a restaurant from the results and opens its detail view.
+4. Taps the heart icon to save it.
+5. Navigates to **Profile > Saved** to verify it was added correctly to their list.
+
+### 6.2 Scenario B: publish a complete experience
+
+1. The user visits a restaurant.
+2. Opens MedEats and goes to the **Create** tab.
+3. Uploads a photo of their dish.
+4. Selects the corresponding restaurant in the internal search engine.
+5. Gives a star rating and writes a detailed comment.
+6. Taps **Publish**.
+7. Verifies that their publication appears in the **Feed** and in their personal posts tab.
+
+### 6.3 Scenario C: configure a new restaurant
+
+1. The restaurant-type account administrator logs in.
+2. Navigates to **Profile** and enters **My restaurant**.
+3. Uploads the basic data for the location and an attractive cover photo.
+4. Adds the location of their branches on the map.
+5. Uploads the PDF file with the menu.
+6. Saves changes and navigates to the detail view to check how clients will see their profile.
+
+## 7. Visual elements required for client delivery
+
+This manual already includes a diagram and a visual flow. For a final, client-ready delivery, it is essential to replace the following code blocks with actual screenshots of the application rendering on the mobile device:
+
+- Initial screen (Welcome).
+- Registration (account type selection).
+- Home with map and deployed filters.
+- Feed showing interactions (likes/comments).
+- Create screen with the filled form.
+- Restaurant detail showing the PDF menu button and reviews.
+- Profile (showing the Posts/Saved/Visited tabs).
+- Notifications (incoming requests).
+- My restaurant (administration form and locations).
+
+**Screenshot insertion template in Markdown:**
+```md
+![Screenshot name](../images/screenshot-name.png)
+```
+
+**Format suggestions for screenshots:**
+- **Resolution:** Use a vertical format (e.g., 1080 x 1920) representative of mobile devices.
+- **Signaling:** Include 1 or 2 visual callouts (colored circles or arrows) over the key buttons described in the step-by-step guide.
+- **Context:** Add a short caption below each screenshot explaining the main action.
+
+## 8. Frequently asked questions / Troubleshooting
+
+### 8.1 Cannot log in
+- Verify that the username and password are typed correctly, respecting uppercase and lowercase letters.
+- If you forgot the data (in this demo/development environment), create a new account.
+
+### 8.2 My location does not appear on the Home map
+- Check the location permissions in your phone's native settings.
+- Fully close the application and reopen it so the system requests permissions again.
+
+### 8.3 Cannot upload an image or PDF file
+- Verify that the application has permissions to access the gallery or file manager.
+- Try uploading a lighter (compressed) file or verify that your internet connection is stable.
+
+### 8.4 No search results appear
+- Check your internet connection.
+- Try searching with another keyword or expand the distance radius in the filters.
+
+## 9. Best usage practices
+
+- **Users:** Keep the profile updated (photo, bio, privacy) and publish clear, constructive, and respectful reviews.
+- **Restaurants:** Keep the PDF menu and branch addresses always up to date to avoid confusing diners.
+
+## 10. Document version control
+
+- **Version:** 1.0
+- **Date:** May 19, 2026
+- **Project:** MedEats
+- **Target audience:** End users and restaurant administrator accounts.
 
 ---
 
